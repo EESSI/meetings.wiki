@@ -1,0 +1,38 @@
+*date*: *(to be determined)*
+
+### Topics
+
+#### GitHub
+
+* creating issues
+    * linking to other issues/PRs
+* wiki
+* pull requests (PRs)
+    * opening a pull request
+    * consulting changed files
+    * creating a review with inline comments
+    * submitting an approved review
+    * commit status & requirements for merging PRs
+    * merging PRs
+    * cleanup (deleting branch in fork)
+* forking a repository
+* CI in GitHub Actions
+* projects
+
+#### Git
+
+* cloning a repository (`git clone`)
+* remotes
+  * `git fetch`
+* branches: creation, deletion, checkout (`git branch`, `git checkout`)
+* updating a repository clone (`git pull`)
+* pushing to a forked repository (`git push`)
+  * `git push --force` (avoid it)
+* checking repo status (`git status`)
+* staging files & creating commits (`git add`, `git commit`)
+* checking changes in working directory (`git diff`)
+  * `git diff --stat`, `git diff --cached`
+* consulting the log (`git log`)
+* `git reset`
+  * `git reset --hard` (careful!)
+* stashing changes (`git stash`, `git stash pop`)
