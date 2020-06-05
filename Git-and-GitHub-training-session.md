@@ -24,7 +24,7 @@
     * cleanup (deleting branch in fork)
     * project policy: don't merge your own PRs (no matter how trivial they are)
       * "two-pair-of-eyes" review policy
-      * enforced in repos by requiring review before PRs can be merged
+      * enforced in repos by requiring review before PRs can be merged to `master` branch
 * forking a repository
 * CI in GitHub Actions
 * projects
