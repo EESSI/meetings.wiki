@@ -30,7 +30,7 @@
 
 ### 2. Update on CVMFS layer
 
-* Bob (RUG) has managed to automate the process to set up a CVMFS Stratum-0/Stratum-1/proxy with Ansible
+* Bob (UG) has managed to automate the process to set up a CVMFS Stratum-0/Stratum-1/proxy with Ansible
   * see pull request at https://github.com/EESSI/cvmfs-layer/pull/1
   * no firewall setup so Stratum-0 can be accessed directly, which is not how it should be used
     * intention is to access via local squid proxy -> Stratum-1 -> Stratum-0
@@ -115,11 +115,11 @@ mind and how we plan to achieve them going forward.
 
 #### CVMFS layer
 
-* Bob (RUG):
+* Bob (UG):
   * document procedure to set up Stratum-0/Stratum-1/proxy/mount
   * Ansible playbook for configuration
 * Thomas (UiO) & Patrick (TUE): test documented procedures
-* Henk-Jan: look into secure workflow for adding software to the master repository on Stratum-1
+* Henk-Jan (UG): look into secure workflow for adding software to the master repository on Stratum-0
 
 #### Compatibility layer
 
