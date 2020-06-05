@@ -1,4 +1,11 @@
-*date*: *(to be determined)*
+### Date
+
+*(to be determined)*
+
+**Please fill out the doodle: https://doodle.com/poll/pemhunv7bvufhm4i**
+
+***If you consider yourself relatively new to Git & GitHub, please add `***` next to your name in the doodle.***
+
 
 ### Topics
 
