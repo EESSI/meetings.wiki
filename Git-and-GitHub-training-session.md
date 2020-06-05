@@ -25,6 +25,8 @@
     * project policy: don't merge your own PRs (no matter how trivial they are)
       * "two-pair-of-eyes" review policy
       * enforced in repos by requiring review before PRs can be merged to `master` branch
+* using the editor
+  * watch out with branch and commit messages!
 * forking a repository
 * CI in GitHub Actions
 * projects
@@ -40,6 +42,7 @@
   * `git push --force` (avoid it)
 * checking repo status (`git status`)
 * staging files & creating commits (`git add`, `git commit`)
+  * attention to commit messages
 * checking changes in working directory (`git diff`)
   * `git diff --stat`, `git diff --cached`
 * consulting the log (`git log`)
