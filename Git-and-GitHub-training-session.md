@@ -18,6 +18,7 @@
     * opening a pull request
     * consulting changed files
     * creating a review with inline comments
+      * making suggested changes
     * submitting an approved review
     * commit status & requirements for merging PRs
     * merging PRs
