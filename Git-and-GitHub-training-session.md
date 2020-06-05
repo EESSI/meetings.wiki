@@ -16,6 +16,7 @@
 * wiki
 * pull requests (PRs)
     * opening a pull request
+      * allow edits
     * consulting changed files
     * creating a review with inline comments
       * making suggested changes
