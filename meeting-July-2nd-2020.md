@@ -7,7 +7,7 @@
    3. Update on filesystem layer [Bob, Thomas]
    4. Update on compatibility layer [Bob, Peter]
    5. Update on software layer [Kenneth, Caspar, Alan]
-   6. ...
+   6. Pilot setup
    99. Who does what the coming weeks?
 
 ### Progress in last month
@@ -33,10 +33,11 @@
 ### 5. Update on software layer
 
 * by Kenneth, Caspar, Alan
+* notes on brainstorm on June 9th: https://github.com/EESSI/easybuild-layer/wiki/Brainstorm-meeting-(June-9th-2020)
 
-### 6. ???
+### 6. Pilot setup
 
-* ... 
+* https://github.com/EESSI/easybuild-layer/wiki/Pilot-setup
 
 ### 99. Who does what the coming weeks?
 
