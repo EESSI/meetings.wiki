@@ -2,12 +2,13 @@ Welcome to the EESSI meetings wiki!
 
 ## Next meeting
 
-* [online meeting: June 4th 2020 - 3pm CEST](meeting-June-4th-2020)
+* [online meeting: July 2nd 2020 - 3pm CEST](meeting-July-2nd-2020)
 
 ## Previous meetings
 
 ### 2020
 
+* [online meeting: June 4th 2020 - 3pm CEST](meeting-June-4th-2020)
 * online meeting (May 7th 2020 - 3pm CEST)
 * online meeting (April 2nd 2020 - 3pm CEST)
 * meeting at TU Delft (Thu March 5th 2020 - 10am-4pm)
