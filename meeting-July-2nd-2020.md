@@ -8,6 +8,7 @@
    4. Update on compatibility layer [Bob, Peter]
    5. Update on software layer [Kenneth, Caspar, Alan]
    6. Pilot setup
+   7. What to do with our new members (meetings/mailing list)?  [Jaco]
    99. Who does what the coming weeks?
 
 ### Progress in last month
