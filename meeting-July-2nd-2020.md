@@ -7,8 +7,8 @@
    3. Update on filesystem layer [Bob, Thomas]
    4. Update on compatibility layer [Bob, Peter]
    5. Update on software layer [Kenneth, Caspar, Alan]
-   6. Pilot setup
-      1. Applying for resources within the [Fenix Infrastructure](https://fenix-ri.eu/news/prace-icei-calls-proposals-0) (deadline 13 July)
+   6. Pilot setup [Kenneth]
+      1. Applying for resources within the [Fenix Infrastructure](https://fenix-ri.eu/news/prace-icei-calls-proposals-0) (deadline 13 July) [Alan]
    7. What to do with our new members (meetings/mailing list)?  [All]
    99. Who does what the coming weeks?
 
@@ -40,6 +40,7 @@
 ### 6. Pilot setup
 
 * https://github.com/EESSI/easybuild-layer/wiki/Pilot-setup
+* Applying for resources within the [Fenix Infrastructure](https://fenix-ri.eu/news/prace-icei-calls-proposals-0) (deadline 13 July)
 
 ###  7. What to do with our new members (meetings/mailing list)
 
