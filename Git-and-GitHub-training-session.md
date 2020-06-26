@@ -16,6 +16,7 @@
 * pull requests (PRs)
     * opening a pull request
       * allow edits
+      * using `fixes #123` in PR description
     * consulting changed files
     * creating a review with inline comments
       * making suggested changes
