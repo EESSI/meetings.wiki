@@ -1,10 +1,9 @@
 ### Date
 
-*(to be determined)*
+~~Please fill out the doodle: https://doodle.com/poll/pemhunv7bvufhm4i~~
+~~If you consider yourself relatively new to Git & GitHub, please add `***` next to your name in the doodle.~~
 
-**Please fill out the doodle: https://doodle.com/poll/pemhunv7bvufhm4i**
-
-***If you consider yourself relatively new to Git & GitHub, please add `***` next to your name in the doodle.***
+**Date set: Friday July 3rd 2020, starting at 2pm (1-2h)**
 
 
 ### Topics
