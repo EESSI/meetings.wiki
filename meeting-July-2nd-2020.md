@@ -9,7 +9,8 @@
    5. Update on software layer [Kenneth, Caspar, Alan]
    6. Pilot setup [Kenneth]
       1. Applying for resources within the [Fenix Infrastructure](https://fenix-ri.eu/news/prace-icei-calls-proposals-0) (deadline 13 July) [Alan]
-   7. What to do with our new members (meetings/mailing list)?  [All]
+   7. Software licenses [Kenneth]
+   8. What to do with our new members (meetings/mailing list)?  [All]
    99. Who does what the coming weeks?
 
 ### Progress in last month
