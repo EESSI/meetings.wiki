@@ -5,7 +5,7 @@
         * ...
    2. Logo, website, docs, Twitter
    3. Feedback on HPCKP'20 talk [Kenneth]
-   4. Update on filesystem layer [Bob, Thomas]
+   4. Update on filesystem layer [Bob, Thomas, Jaco]
    5. Update on compatibility layer [Bob, Peter]
    6. Update on software layer [Kenneth, Caspar, Alan]
    7. Pilot setup [Kenneth]
