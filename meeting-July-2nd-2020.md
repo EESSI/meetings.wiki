@@ -62,8 +62,8 @@
 
 * experimenting with Gentoo Prefix bootstrap installation
   * bootstrap script is not 100% reliable
-    * ran into issues with broken `bzipz` installation, circular dependency, silly typos, ...
-    * not all problems are caught upstream quickly (although they do have some CI setup)
+    * ran into issues with broken `bzip2` installation, circular dependency, silly typos, ...
+    * not all problems are caught upstream quickly (although they do have some [CI setup](https://dev.azure.com/ssi-gentoo/prefix-ci/))
     * but response from Prefix developers in case of problems is really quick
   * we may need a better way of controlling the Prefix, especially for a production setup
      * Alex: using snapshot of Prefix repository may help
