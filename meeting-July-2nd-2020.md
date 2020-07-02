@@ -3,7 +3,7 @@
 * agenda:
    1. Short introduction by new partners (if any)
         * ...
-   2. Logo
+   2. Logo, website, docs, Twitter
    3. Feedback on HPCKP'20 talk [Kenneth]
    4. Update on filesystem layer [Bob, Thomas]
    5. Update on compatibility layer [Bob, Peter]
