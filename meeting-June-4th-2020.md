@@ -12,6 +12,10 @@
    6. Need for introduction on Git & GitHub? [Kenneth]
    7. Who does what the coming weeks?
 
+### Slides
+
+* **slides available at [https://github.com/EESSI/meetings/blob/master/meetings/EESSI_meeting_20200604.pdf](https://github.com/EESSI/meetings/blob/master/meetings/EESSI_meeting_20200604.pdf)**
+
 ### Progress in last month
 
 * GitHub organization: https://github.com/EESSI
