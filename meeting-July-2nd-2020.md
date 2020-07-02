@@ -3,14 +3,15 @@
 * agenda:
    1. Short introduction by new partners (if any)
         * ...
-   2. Feedback on HPCKP'20 talk [Kenneth]
-   3. Update on filesystem layer [Bob, Thomas]
-   4. Update on compatibility layer [Bob, Peter]
-   5. Update on software layer [Kenneth, Caspar, Alan]
-   6. Pilot setup [Kenneth]
+   2. Logo
+   3. Feedback on HPCKP'20 talk [Kenneth]
+   4. Update on filesystem layer [Bob, Thomas]
+   5. Update on compatibility layer [Bob, Peter]
+   6. Update on software layer [Kenneth, Caspar, Alan]
+   7. Pilot setup [Kenneth]
       1. Applying for resources within the [Fenix Infrastructure](https://fenix-ri.eu/news/prace-icei-calls-proposals-0) (deadline 13 July) [Alan]
-   7. Software licenses [Kenneth]
-   8. What to do with our new members (meetings/mailing list)?  [All]
+   8. Software licenses [Kenneth]
+   9. What to do with our new members (meetings/mailing list)?  [All]
    99. Who does what the coming weeks?
 
 ### Progress in last month
