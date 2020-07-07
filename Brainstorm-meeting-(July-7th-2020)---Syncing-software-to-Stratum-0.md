@@ -36,6 +36,7 @@
   - benchmark delay compared to installation on local filesystem
   - test with GCC/9.3.0 + deps?
   - try to use publisher container image (only CVMFS)
+    - based on container image for CVMFS client: https://github.com/EESSI/filesystem-layer/issues/10#issuecomment-652985462
   - report back Thu Aug 6th 2020 at next EESSI meeting?
 
 - optimizations in CVMFS (https://github.com/EESSI/filesystem-layer/issues/29)
@@ -50,6 +51,9 @@
    - one catalog for all versions of a software package?
    - can also be done automatically (see CVMFS manual)
      - can still intervene for exceptional cases, if necessary
+  - see:
+   - https://cvmfs.readthedocs.io/en/stable/cpt-repo.html#recommendations-for-nested-catalogs
+   - https://cvmfs.readthedocs.io/en/stable/cpt-repo.html#managing-nested-catalogs-with-cvmfsdirtab
 
 - granularity of transactions?
   - each installation as a separate transaction?
