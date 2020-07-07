@@ -58,4 +58,12 @@
 
 - EasyBuild configuration:
   - for now (in container recipe): use CLI options
-  - later: driver script will configure EB
+  - later: driver script will configure EB (https://github.com/EESSI/software-layer/pull/5)
+    - through `set_up_configuration` function
+
+- AP:
+  - Bob + Maxim: look into container recipe for CVMFS publisher
+    - Maxim: report during next EESSI meeting (Thu Aug 6th)
+  - Caspar: EB driver script (maybe)
+  - Alan: testing, feedback
+  - Kenneth: well deserved vacation
