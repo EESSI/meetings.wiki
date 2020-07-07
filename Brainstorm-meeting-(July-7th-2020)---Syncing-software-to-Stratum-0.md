@@ -53,3 +53,5 @@
 
 - granularity of transactions?
   - each installation as a separate transaction?
+
+- Goal: container that takes private key + easyconfig and eventually results in installation being added to Stratum-0?
