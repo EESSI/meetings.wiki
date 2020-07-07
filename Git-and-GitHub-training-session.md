@@ -5,6 +5,10 @@
 
 **Date set: Friday July 3rd 2020, starting at 2pm (1-2h)**
 
+### Slides / recording
+
+* slides: https://github.com/EESSI/meetings/blob/master/other/git-training-20200603/eessi_git_training_20200603.pdf
+* recording: https://www.youtube.com/watch?v=eqcqpnl-wf8
 
 ### Topics
 
