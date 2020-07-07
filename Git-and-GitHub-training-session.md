@@ -7,7 +7,7 @@
 
 ### Slides / recording
 
-* slides: https://github.com/EESSI/meetings/blob/master/other/git-training-20200603/eessi_git_training_20200603.pdf
+* slides: https://github.com/EESSI/meetings/blob/master/other/git-training-20200703/eessi_git_training_20200703.pdf
 * recording: https://www.youtube.com/watch?v=eqcqpnl-wf8
 
 ### Topics
