@@ -55,3 +55,7 @@
   - each installation as a separate transaction?
 
 - Goal: container that takes private key + easyconfig and eventually results in installation being added to Stratum-0?
+
+- EasyBuild configuration:
+  - for now (in container recipe): use CLI options
+  - later: driver script will configure EB
