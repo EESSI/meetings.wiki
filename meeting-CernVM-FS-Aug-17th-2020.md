@@ -43,6 +43,7 @@
     * some concerns w.r.t. requiring root privileges, can this be avoided?
     * one significant advantage of gateway/publisher setup is support for ACLs
       * build nodes can be allowed to only write in a specific subtree of the filesystem (e.g. Haswell build node in `/cvmfs/.../software/x86_84/intel/haswell/`)
+      * restrict who can change core scripts/configuration, make changes in compatibility layer, tweak toolchains, install apps, etc.
   * other approach is to mount read-only filesystem in different location and use `overlayfs` to get illusion of read-write filesystem
     * there are some concerns here with a long-living setup like this, especially when read-only `/cvmfs` repo gets updated
     * `overlayfs` assumes it's immutable, weird things can happen when it changes (dixit `overlayfs` developer)
