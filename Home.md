@@ -2,12 +2,14 @@ Welcome to the EESSI meetings wiki!
 
 ## Next meeting
 
-* [online meeting: Thu Aug 6th 2020 - 3pm CEST](meeting-Aug-6th-2020)
+* [online meeting: Thu Sep 3rd 2020 - 3pm CEST](meeting-Sep-3rd-2020)
 
 ## Previous meetings
 
 ### 2020
 
+* [meeting with CernVM-FS developers: Mon Aug 17th 2020 - 5pm CEST](meeting-CernVM-FS-Aug-17th-2020)
+* [online meeting: Thu Aug 6th 2020 - 3pm CEST](meeting-Aug-6th-2020)
 * [online meeting: Thu July 2nd 2020 - 3pm CEST](meeting-July-2nd-2020)
 * [online meeting: Thu June 4th 2020 - 3pm CEST](meeting-June-4th-2020)
 * online meeting (Thu May 7th 2020 - 3pm CEST)
