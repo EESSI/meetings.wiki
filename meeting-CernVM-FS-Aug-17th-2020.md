@@ -36,7 +36,7 @@
 * some care should be taken w.r.t. gateway/publisher setup
   * probably not suited yet for production use because it has not really been battle tested
   * alternate approaches are known to work, incl. using cloud storage like S3
-* interaction with CernVS-FS developers: [mailing list](cvmfs-talk@cern.ch), [bug tracker](https://sft.its.cern.ch/jira/projects/CVM/issues), [GitHub repo](https://github.com/cvmfs/cvmfs), monthly calls (5-10 people), user meeting
+* interaction with CernVM-FS developers: [mailing list](cvmfs-talk@cern.ch), [bug tracker](https://sft.its.cern.ch/jira/projects/CVM/issues), [GitHub repo](https://github.com/cvmfs/cvmfs), monthly calls (5-10 people), user meeting
 
 * discussion about best approach to publish software to `/cvmfs` repo
   * gateway/publisher setup may not be fully mature yet, but it seems like the best way forward for EESSI in the long run
