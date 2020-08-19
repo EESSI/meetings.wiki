@@ -11,6 +11,7 @@
 
 * Jakob Blomer (CERN)
 * Maxime Boissonneault (Compute Canada)
+* Bob Droge (Univ. of Groningen)
 * Carlos Fenoy (Roche)
 * John Hearns (Dell Technologies)
 * Kenneth Hoste (HPC-UGent)
