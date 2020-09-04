@@ -1,4 +1,4 @@
-* date & time: Thu Sept 4pm 2020 - 2pm CEST (noon UTC)
+* date & time: Thu Sept 3rd 2020 - 2pm CEST (noon UTC)
   * (every first Thursday of the month)
 * venue: *(online, see mail for meeting link, or ask in Slack)*
 * agenda:
