@@ -2,7 +2,7 @@ Welcome to the EESSI meetings wiki!
 
 ## Next meetings
 
-* meeting with CernVM-FS developers: Fri Sept 18th 2020 - 5pm CEST
+* [meeting with CernVM-FS developers: Fri Sept 18th 2020 - 5pm CEST](meeting-CernVM-FS-Sept-18th-2020)
 * [online EESSI meeting: Thu Oct 1st 2020 - 2pm CEST](meeting-Oct-1st-2020)
 
 ## Previous meetings
