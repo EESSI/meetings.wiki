@@ -4,6 +4,7 @@ Welcome to the EESSI meetings wiki!
 
 * [online EESSI meeting: Thu Oct 1st 2020 - 2pm CEST](meeting-Oct-1st-2020)
 * online EESSI meeting: Thu Nov 5th 2020 - 2pm CEST
+* online EESSI meeting: Thu Dec 3rd 2020 - 2pm CEST
 
 ## Previous meetings
 
