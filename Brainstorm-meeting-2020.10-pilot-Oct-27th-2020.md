@@ -9,11 +9,12 @@
 * John Hearns
 * Peter Stol
 
-### Slides
+### Slides + project board
 https://github.com/EESSI/meetings/blob/master/meetings/EESSI_pilot_2020.10_brainstorm_20201027.pdf
+https://github.com/orgs/EESSI/projects/2
 
 ### Notes
-* See slides for the action items
+* See slides and project board for the action items
 * Focus on fixing broken things
 * For all other stuff, make Github issues
   * We should start prioritizing and ordering these
