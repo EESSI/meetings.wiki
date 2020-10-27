@@ -10,8 +10,9 @@
 * Peter Stol
 
 ### Slides + project board
-https://github.com/EESSI/meetings/blob/master/meetings/EESSI_pilot_2020.10_brainstorm_20201027.pdf
-https://github.com/orgs/EESSI/projects/2
+
+* https://github.com/EESSI/meetings/blob/master/meetings/EESSI_pilot_2020.10_brainstorm_20201027.pdf
+* https://github.com/orgs/EESSI/projects/2
 
 ### Notes
 * See slides and project board for the action items
