@@ -10,6 +10,7 @@ Welcome to the EESSI meetings wiki!
 
 ### 2020
 
+* [brainstorm meeting about 2020.10 pilot: Tue Oct 17th - 9:30 CEST](Brainstorm-meeting-2020.10-pilot-Oct-27th-2020)
 * [meeting with CernVM-FS developers: Fri Sept 18th 2020 - 5pm CEST](meeting-CernVM-FS-Sept-18th-2020)
 * [online EESSI meeting: Thu Sep 3rd 2020 - 2pm CEST](meeting-Sept-3rd-2020)
 * [meeting with CernVM-FS developers: Mon Aug 17th 2020 - 5pm CEST](meeting-CernVM-FS-Aug-17th-2020)
