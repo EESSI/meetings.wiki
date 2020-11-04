@@ -7,43 +7,46 @@
       * Filesystem layer
       * Compatibility layer
       * Software layer
-   3. Next steps
-   5. Q&A
+   3. Norwegian Environment for Scientific Software Installations (NESSI)
+   4. Potential sponsorship by Microsoft Azure
+   5. Next steps
+   6. Q&A
 
 ### Slides
 
-* *(coming soon)*
+* https://github.com/EESSI/meetings/blob/master/meetings/EESSI_meeting_20201001.pdf
 
 ### Short introduction by new people
 
-* ...
+* quick introductions by:
+  * Marcel Kemp (Dell Technologies)
+  * John Dey (Fred Hutch Cancer Research Centre, Seattle)
+  * Axel Rosén (Univ. of Oslo)
 
 ### Progress in last month
 
-#### Filesystem layer (???)
+#### Testing of 2020.08 pilot repo
 
-* (see meeting slides for recent activities)
-* questions:
-  * ...
+* *(see meeting slides for detailed info)*
 
+#### Filesystem layer (Bob)
 
-#### Compatibility layer (???)
+* *(see meeting slides for detailed info)*
 
-* (see meeting slides for recent activities)
-* questions:
-  * ...
+#### Compatibility layer (Peter)
 
-#### Software layer (???)
+* *(see meeting slides for detailed info)*
 
-* (see meeting slides for recent activities)
-* questions:
-  * ...
+#### Software layer (Kenneth)
+
+* *(see meeting slides for detailed info)*
 
 ### Next steps
 
-* ...
-* (more info in meeting slides)
+* *(see meeting slides for detailed info)*
 
 ### Q&A
 
-* ...
+* Caspar: same performance for OpenFOAM on Haswell as native installation?
+  * Kenneth: only tested single-node, no detailed performance comparisons yet
+* Caspar: better documentation for using `fuse-overlay` container on build node needed
