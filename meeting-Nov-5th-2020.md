@@ -7,6 +7,17 @@
       * Filesystem layer
       * Compatibility layer
       * Software layer
+   2. Meeting with Azure on potential sponsorship (Oct 7th)
+   3. Brainstorm meeting - build script (Oct 9th)
+   4. Brainstorm meeting - testing with ReFrame (Oct 23rd)
+   5. Testing of 2020.09 version of pilot repository
+   6. Licenses for EESSI GitHub repositories
+   7. Progress update
+     * Filesystem layer
+     * Compatibility layer
+     * Software layer
+     * Automating deployment process
+     * 2020.10 version of pilot repository
    3. Next steps
    5. Q&A
 
