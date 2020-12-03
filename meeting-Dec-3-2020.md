@@ -19,7 +19,7 @@
 
 ### Slides
 
-* *(coming soon)*
+* https://github.com/EESSI/meetings/blob/master/meetings/EESSI_meeting_20201203.pdf
 
 ### Short introduction by new people
 
