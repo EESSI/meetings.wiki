@@ -2,13 +2,13 @@ Welcome to the EESSI meetings wiki!
 
 ## Next meetings
 
-* [online EESSI meeting: Thu Nov 5th 2020 - 2pm CEST](meeting-Nov-5th-2020)
-* online EESSI meeting: Thu Dec 3rd 2020 - 2pm CEST
+* [online EESSI meeting: Thu Dec 3rd 2020 - 2pm CEST](meeting-Dec-3-2020)
 
 ## Previous meetings
 
 ### 2020
 
+* [online EESSI meeting: Thu Nov 5th 2020 - 2pm CEST](meeting-Nov-5th-2020)
 * [brainstorm meeting about 2020.10 pilot: Tue Oct 17th - 9:30 CEST](Brainstorm-meeting-2020.10-pilot-Oct-27th-2020)
 * [online EESSI meeting: Thu Oct 1st 2020 - 2pm CEST](meeting-Oct-1st-2020)
 * [meeting with CernVM-FS developers: Fri Sept 18th 2020 - 5pm CEST](meeting-CernVM-FS-Sept-18th-2020)
