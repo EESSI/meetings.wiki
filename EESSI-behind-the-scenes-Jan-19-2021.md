@@ -4,7 +4,5 @@
   - behind-the-scenes look at the EESSI project, to introduce people new to the project who would like to contribute
 
 
-### Slides
-
-* *(coming soon)*
+See also https://github.com/EESSI/docs/tree/master/talks/20210119_EESSI_behind_the_scenes
 
