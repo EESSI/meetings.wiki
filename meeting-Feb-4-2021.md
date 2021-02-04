@@ -4,9 +4,13 @@
 * agenda:
    - Quick introduction by new people
    - EESSI-related meetings in last month
+   - CernVM-FS tutorial
    - Progress update per EESSI layer
-   - Pilot repository: changes & status
-   - ...
+   - 2020.12 version of pilot repository: changes & status, testing
+   - Updates on sponsorship by Azure/AWS
+   - Test cluster in AWS
+   - Project proposals: NESSI & S4
+   - EESSI consortium updates
    - Next steps
    - Past & upcoming events
    - Q&A
@@ -14,4 +18,4 @@
 
 ### Slides
 
-* *(coming soon)*
+* see https://github.com/EESSI/meetings/blob/master/meetings/EESSI_meeting_20210204.pdf
