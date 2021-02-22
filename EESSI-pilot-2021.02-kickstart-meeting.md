@@ -11,6 +11,7 @@
     * Gentoo security status (hidden check?)
     * running smoke tests in software layer?
 * Documentation
-  * migrate stuff from `README` in `filesystam-layer` repo into proper documentation
+  * migrate stuff from `README` in `filesystem-layer` repo into proper documentation
+  * various `documentation` issues in `filesystem-layer` for different use cases/procedures: https://github.com/EESSI/filesystem-layer/issues?q=is%3Aopen+is%3Aissue+label%3Adocumentation
   * properly document procedure for EESSI build nodes ([docs issue #50](https://github.com/EESSI/docs/issues/50))
   * overview of available resources ([docs issue #61](https://github.com/EESSI/docs/issues/61))
