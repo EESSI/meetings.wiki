@@ -5,6 +5,7 @@
 * Setting up additional Stratum-1 servers in AWS
   * volunteers other than the usual suspects? 
 * Monitoring setup (using Prometheus)
+  * see https://github.com/orgs/EESSI/projects/6
   * list of things to monitor?
     * Health of CernVM-FS Stratum-0 and Stratum-1 servers
     * Gentoo security status (hidden check?)
