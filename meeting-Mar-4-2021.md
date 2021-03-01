@@ -6,7 +6,7 @@
    - EESSI-related meetings in last month
    - Progress update per EESSI layer
    - Pilot repository: changes & status
-   - ...
+   - Overview of used AWS resources in last month
    - Next steps
    - Past & upcoming events
    - Q&A
