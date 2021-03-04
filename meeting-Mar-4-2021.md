@@ -55,7 +55,7 @@ There are several options for finding the CUDA (driver) libraries. We need to fi
   - no real disadvantage as long as we stick to the `eessi-hpc.org` domain
   - additional repositories will be picked up (because we use a single master key)
 
-- set `CVMFS_CLIENT_PROFILE=single` instead of `CVMFS_PROXY=DIRECT` in your `default.local` when using our new cvmfs-config packages on a single machine; if you do ha
+- set `CVMFS_CLIENT_PROFILE=single` instead of `CVMFS_HTTP_PROXY=DIRECT` in your `default.local` when using our new cvmfs-config packages on a single machine without a proxy; if you do have a proxy, still set `CVMFS_HTTP_PROXY` manually.
 
 - Volunteers for setting up a Stratum 1 in AWS: Jörg 
 
