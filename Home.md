@@ -2,12 +2,13 @@ Welcome to the EESSI meetings wiki!
 
 ## Next meetings
 
-* [online EESSI meeting: Thu Mar 4th 2021 - 2pm CET](meeting-Mar-4-2021)
+* [online EESSI meeting: Thu Apr 1st 2021 - 2pm CET](meeting-Apr-1-2021)
 
 ## Previous meetings
 
 ### 2021
 
+* [online EESSI meeting: Thu Mar 4th 2021 - 2pm CET](meeting-Mar-4-2021)
 * [online EESSI meeting: Thu Feb 4th 2021 - 2pm CET](meeting-Feb-4-2021)
 * [EESSI - behind the scenes presentation: Tue Jan 19th 2021 - 10am-12 CET](EESSI-behind-the-scenes-Jan-19-2021)
 * [online EESSI meeting: Thu Jan 7th 2021 - 2pm CET](meeting-Jan-7-2021)
