@@ -2,7 +2,7 @@ Welcome to the EESSI meetings wiki!
 
 ## Next meetings
 
-* [online EESSI meeting: Thu Apr 1st 2021 - 2pm CET](meeting-Apr-1-2021)
+* [online EESSI meeting: Thu Apr 1st 2021 - 2pm CEST (12:00 UTC)](meeting-Apr-1-2021)
 
 ## Previous meetings
 
