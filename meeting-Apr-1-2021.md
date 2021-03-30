@@ -4,13 +4,15 @@
 * agenda:
    - Quick introduction by new people
    - EESSI-related meetings in last month
+   - Application for CZI grant “Essential Open Source Software for Science”
    - Progress update per EESSI layer
    - Pilot repository: changes & status
-   - Overview of used AWS resources in last month
+   - Usage of AWS resources
+   - Discussion with NVIDIA w.r.t. CUDA
+   - S4 NeIC project proposal + NESSI test lab
    - Next steps
    - Past & upcoming events
    - Q&A
-
 
 ### Slides
 
