@@ -1,4 +1,4 @@
-* date & time: Thu Apr 1st 2021 - 2pm CEST (12pm UTC)
+* date & time: Thu Apr 1st 2021 - 2pm CEST (12:00 UTC)
   * (every first Thursday of the month)
 * venue: *(online, see mail for meeting link, or ask in Slack)*
 * agenda:
