@@ -10,6 +10,7 @@ Welcome to the EESSI meetings wiki!
 
 ### 2021
 
+* [Brainstorm meeting about installing software stacks on new clusters: Fri Apr 23rd 2021   3pm CEST (1pm UTC)](Brainstorm-software-stacks-new-clusters-Apr-23-2021)
 * [online EESSI meeting: Thu Apr 1st 2021 - 2pm CEST (12:00 UTC)](meeting-Apr-1-2021)
 * [online EESSI meeting: Thu Mar 4th 2021 - 2pm CET](meeting-Mar-4-2021)
 * [online EESSI meeting: Thu Feb 4th 2021 - 2pm CET](meeting-Feb-4-2021)
