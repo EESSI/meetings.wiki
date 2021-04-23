@@ -55,6 +55,7 @@ Options:
 - Jörg also had the idea to mix modules files from local installation and EESSI; how do you make sure that dependencies (e.g. `libpng` and `libjpeg`) are picked up from the right stack?
     - RPATH should solve the issue
     - Whatever comes first in the `$MODULEPATH` will be used, so make sure that you local module directories are listed first
+    - Using the easystacks, it should be easy to just rebuild things easily, either fully or only the module files
 - Focus on stable release:
     - GCCcore + useful apps built with GCCcore (e.g. Perl)
     - Start testing already and see how this works
