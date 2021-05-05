@@ -2,7 +2,7 @@ Welcome to the EESSI meetings wiki!
 
 ## Next meetings
 
-* online EESSI meeting: Thu May 6th 2021 - 2pm CEST (12:00 UTC)
+* [online EESSI meeting: Thu May 6th 2021 - 2pm CEST (12:00 UTC)](https://github.com/EESSI/meetings/wiki/meeting-May-6-2021)
 * online EESSI meeting: Thu June 3rd 2021 - 2pm CEST (12:00 UTC)
 * online EESSI meeting: Thu July 1st 2021 - 2pm CEST (12:00 UTC)
 
@@ -11,7 +11,7 @@ Welcome to the EESSI meetings wiki!
 ### 2021
 
 * [Brainstorm meeting about installing software stacks on new clusters: Fri Apr 23rd 2021   3pm CEST (1pm UTC)](Brainstorm-software-stacks-new-clusters-Apr-23-2021)
-* [online EESSI meeting: Thu Apr 1st 2021 - 2pm CEST (12:00 UTC)](meeting-Apr-1-2021)
+* [online EESSI meeting: Thu Apr 1st 2021 - 2pm CEST (12:00 UTC)](https://github.com/EESSI/meetings/wiki/meeting-Apr-1-2021)
 * [online EESSI meeting: Thu Mar 4th 2021 - 2pm CET](meeting-Mar-4-2021)
 * [online EESSI meeting: Thu Feb 4th 2021 - 2pm CET](meeting-Feb-4-2021)
 * [EESSI - behind the scenes presentation: Tue Jan 19th 2021 - 10am-12 CET](EESSI-behind-the-scenes-Jan-19-2021)
