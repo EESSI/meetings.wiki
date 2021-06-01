@@ -26,4 +26,18 @@
 
 #### Introduction by new people
 
-- ...
+- Frank Everdij (TUDelft)
+- Martin Errenst (HPC.NRW)
+
+#### CZI grant rejected
+
+* too much money requested, not enough motivation?
+* no chance to get more details on why proposal was not accepted
+
+#### CernVM-FS bug
+
+* workaround requires that you know *what* to symlink?
+
+#### Infrastructure in AWS
+
+* 1GB of RAM on login node is not enough for Terraform, apparently...
