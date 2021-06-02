@@ -9,8 +9,8 @@
    - Progress update per EESSI layer
    - 2021.03 version of pilot repository: status
    - Testing with ReFrame
-   - AWS/Azure update
-   - Past & upcoming events
+   - AWS/Azure update + infrastructure in AWS
+   - EESSI paper
    - Q&A
 
 ### Slides
