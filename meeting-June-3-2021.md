@@ -11,6 +11,7 @@
    - Testing with ReFrame
    - AWS/Azure update + infrastructure in AWS
    - EESSI paper
+   - Upcoming events
    - Q&A
 
 ### Slides
