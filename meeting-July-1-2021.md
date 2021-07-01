@@ -11,7 +11,6 @@
    - AWS/Azure update
    - Infrastructure in AWS
    - Progress towards automating deployment of software installations
-   - Upcoming events
    - Q&A
 
 ### Slides
