@@ -15,7 +15,7 @@
 
 ### Slides
 
-* *(coming soon)*
+* https://github.com/EESSI/meetings/blob/main/meetings/EESSI_meeting_20210701.pdf
 
 ### Meeting notes
 
