@@ -8,7 +8,7 @@
    - EESSI-related meetings in last month
    - Progress update per EESSI layer
    - 2021.06 version of pilot repository
-   - AWS/Azure update
+   - AWS/Azure sponsorship update
    - Q&A
 
 ### Slides
