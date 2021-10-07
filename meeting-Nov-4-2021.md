@@ -2,7 +2,7 @@
 
 # 20211104 meeting notes
 
-* date & time: Thu November 4th 2021 - 2pm CEST (12:00 UTC)
+* date & time: Thu November 4th 2021 - 2pm CET (13:00 UTC)
   * (every first Thursday of the month)
 * venue: *(online, see mail for meeting link, or ask in Slack)*
 * agenda:
