@@ -2,13 +2,15 @@ Welcome to the EESSI meetings wiki!
 
 ## Next meetings
 
-* [online EESSI meeting: Thu Oct 7th 2021 - 2pm CEST (12:00 UTC)](https://github.com/EESSI/meetings/wiki/meeting-Oct-7-2021)
 * [online EESSI meeting: Thu Nov 4th 2021 - 2pm CET (13:00 UTC)](https://github.com/EESSI/meetings/wiki/meeting-Nov-4-2021)
+* online EESSI meeting: Thu Dec 2nd 2021 - 2pm CET (13:00 UTC)
 
 ## Previous meetings
 
 ### 2021
 
+* [online EESSI meeting: Thu Oct 7th 2021 - 2pm CEST (12:00 UTC)](https://github.com/EESSI/meetings/wiki/meeting-Oct-7-2021)
+* [EESSI/Azure monthly sync meeting: Fri Sept 17th 2021 - 13:00 UTC](https://github.com/EESSI/meetings/wiki/Azure-meeting-Sept-17-2021)
 * [online EESSI meeting: Thu Sept 2nd 2021 - 2pm CEST (12:00 UTC)](https://github.com/EESSI/meetings/wiki/meeting-Sep-2-2021)
 * [online EESSI meeting: Thu Aug 5th 2021 - 2pm CEST (12:00 UTC)](https://github.com/EESSI/meetings/wiki/meeting-Aug-5-2021)
 * [online EESSI meeting: Thu July 1st 2021 - 2pm CEST (12:00 UTC)](https://github.com/EESSI/meetings/wiki/meeting-July-1-2021)
