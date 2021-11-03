@@ -8,8 +8,9 @@
 * agenda:
    - Quick introduction by new people
    - EESSI-related meetings in last month
-   - Progress update per EESSI layer
    - 2021.06 version of pilot repository
+   - Testing of pilot version 2021.06
+   - Progress update per EESSI layer
    - Infrastructure status and updates
    - AWS/Azure sponsorship update
    - Update on EESSI journal paper
