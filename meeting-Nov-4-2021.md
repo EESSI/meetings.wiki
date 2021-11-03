@@ -10,10 +10,10 @@
    - EESSI-related meetings in last month
    - Progress update per EESSI layer
    - 2021.06 version of pilot repository
-   - ReFrame updates
    - Infrastructure status and updates
    - AWS/Azure sponsorship update
-   - Update on EESSI journal paper + S4 NeIC project proposal
+   - Update on EESSI journal paper
+   - Upcoming events
    - Q&A
 
 ### Slides
