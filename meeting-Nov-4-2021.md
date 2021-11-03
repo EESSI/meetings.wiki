@@ -14,6 +14,7 @@
    - Infrastructure status and updates
    - AWS/Azure sponsorship update
    - Update on EESSI journal paper
+   - EESSI risk analysis
    - Upcoming events
    - Q&A
 
