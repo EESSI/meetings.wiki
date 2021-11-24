@@ -10,7 +10,8 @@ Welcome to the EESSI meetings wiki!
 
 ### 2021
 
-* [brainstorm meeting about 2021.12 pilot: Mon Nov 15th - 15:00 CET](Brainstorm-meeting-2020.12-pilot-Nov-15th-2021)
+* [brainstorm meeting about software deployment pipeline and testing: Wed Nov 24th 2021 (14:00 UTC)](https://github.com/EESSI/meetings/wiki/Brainstorm-meeting-software-deployment-Nov-24th-2021)
+* [brainstorm meeting about 2021.12 pilot: Mon Nov 15th 2021 (14:00 UTC)](Brainstorm-meeting-2020.12-pilot-Nov-15th-2021)
 * [online EESSI meeting: Thu Nov 4th 2021 - 2pm CET (13:00 UTC)](https://github.com/EESSI/meetings/wiki/meeting-Nov-4-2021)
 * [EESSI/Azure monthly sync meeting: Fri Oct 15th 2021 - 13:00 UTC](https://github.com/EESSI/meetings/wiki/Azure-meeting-Oct-15-2021)
 * [online EESSI meeting: Thu Oct 7th 2021 - 2pm CEST (12:00 UTC)](https://github.com/EESSI/meetings/wiki/meeting-Oct-7-2021)
