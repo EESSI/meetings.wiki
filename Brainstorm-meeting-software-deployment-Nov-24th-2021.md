@@ -1,4 +1,4 @@
-# EESSI brainstorm software deployment (2021-11-24)
+
 
 ## Attendees
 
