@@ -20,6 +20,8 @@
 
 ## Notes
 
+slides available at https://github.com/EESSI/meetings/blob/main/meetings/EESSI_brainstorm_software_deployment_testing_2021-11-24.pdf
+
 ### Software tests
 
 - writing our own tests vs test suite that comes with software
