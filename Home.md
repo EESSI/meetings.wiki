@@ -4,7 +4,9 @@ Welcome to the EESSI meetings wiki!
 
 * [online EESSI meeting: Thu Dec 2nd 2021 - 2pm CET (13:00 UTC)](https://github.com/EESSI/meetings/wiki/meeting-Dec-2-2021)
 * [EESSI hackathon week (13-17 Dec 2021)](https://github.com/EESSI/meetings/wiki/EESSI-hackathon-Dec'21)
+* [online EESSI meeting: Thu Jan 6th 2022 - 2pm CET (13:00 UTC)](https://github.com/EESSI/meetings/wiki/meeting-Jan-6-2022)
 * [EESSI hackathon week (17-21 Jan 2022)](https://github.com/EESSI/meetings/wiki/EESSI-hackathon-Jan'22)
+* [online EESSI meeting: Thu Feb 3rd 2022 - 2pm CET (13:00 UTC)](https://github.com/EESSI/meetings/wiki/meeting-Feb-3-2022)
 
 ## Previous meetings
 
