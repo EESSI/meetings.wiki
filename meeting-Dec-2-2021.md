@@ -106,6 +106,7 @@
     - Graviton 3 (not available yet, only as preview)
     - `G5g` instances with Arm Graviton2 CPUs and NVIDIA T4G Tensor Core GPUs
 - Everybody agrees that this hackathon is a brilliant idea :-)
+- **If you plan to actively participate, please fill out the doodle: https://doodle.com/poll/xha7h6pawwuk5xc2**
 
 #### Upcoming events
 
