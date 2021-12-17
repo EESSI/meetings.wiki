@@ -6,6 +6,7 @@
     - joining kickoff/sync/show&tell meetings
     - spending a couple of hours that week on one or more of the outlined tasks (in group)
     - take extensive notes (to integrate into documentation later)
+- https://github.com/EESSI/hackathons/tree/main/2022-01
 
 ## Planned meetings
 
