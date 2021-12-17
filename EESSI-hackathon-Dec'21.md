@@ -10,7 +10,7 @@
 
 ## Links
 
-* [original hackmd doc with list of potential tasks](https://hackmd.io/L763hQgRS5Shn04rAbVmWA)
+* [original list of potential tasks](https://github.com/EESSI/meetings/wiki/EESSI-hackathon---list-of-potential-tasks-(Nov'21))
 * **GitHub repo for EESSI hackathon(s): https://github.com/EESSI/hackathons**
 
 ## Meetings
