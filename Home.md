@@ -2,8 +2,6 @@ Welcome to the EESSI meetings wiki!
 
 ## Next meetings
 
-* [online EESSI meeting: Thu Dec 2nd 2021 - 2pm CET (13:00 UTC)](https://github.com/EESSI/meetings/wiki/meeting-Dec-2-2021)
-* [EESSI hackathon week (13-17 Dec 2021)](https://github.com/EESSI/meetings/wiki/EESSI-hackathon-Dec'21)
 * [online EESSI meeting: Thu Jan 6th 2022 - 2pm CET (13:00 UTC)](https://github.com/EESSI/meetings/wiki/meeting-Jan-6-2022)
 * [EESSI hackathon week (17-21 Jan 2022)](https://github.com/EESSI/meetings/wiki/EESSI-hackathon-Jan'22)
 * [online EESSI meeting: Thu Feb 3rd 2022 - 2pm CET (13:00 UTC)](https://github.com/EESSI/meetings/wiki/meeting-Feb-3-2022)
@@ -12,6 +10,8 @@ Welcome to the EESSI meetings wiki!
 
 ### 2021
 
+* [EESSI hackathon week (13-17 Dec 2021)](https://github.com/EESSI/meetings/wiki/EESSI-hackathon-Dec'21)
+* [online EESSI meeting: Thu Dec 2nd 2021 - 2pm CET (13:00 UTC)](https://github.com/EESSI/meetings/wiki/meeting-Dec-2-2021)
 * [brainstorm meeting about GitHub App for software-layer repo: Fri Nov 26th 2021 (15:30 UTC)](https://github.com/EESSI/meetings/wiki/Brainstorm-meeting-github-app-software-layer-Nov-26th-2021)
 * [brainstorm meeting about software deployment pipeline and testing: Wed Nov 24th 2021 (14:00 UTC)](https://github.com/EESSI/meetings/wiki/Brainstorm-meeting-software-deployment-Nov-24th-2021)
 * [EESSI/Azure monthly sync meeting: Fri Nov 19th 2021 - 13:00 UTC](https://github.com/EESSI/meetings/wiki/Azure-meeting-Nov-19-2021)
