@@ -14,7 +14,6 @@
    - Upcoming events
    - Q&A
 
-
 ### Slides
 
 * https://github.com/EESSI/meetings/blob/main/meetings/EESSI_meeting_20220106.pdf
@@ -38,6 +37,7 @@
 
 * Magic Castle cluster at FENIX and CitC cluster in AWS are still available!
   * to get access for experimenting with EESSI, see https://github.com/EESSI/hackathons/blob/main/2021-12/magic_castle + https://github.com/EESSI/hackathons/blob/main/2021-12/citc
+* tasks will be continued for next EESSI hackathon (Jan'22)
 
 #### Progress update per EESSI layer
 
@@ -71,4 +71,12 @@
 
 #### Q&A
 
-- ...
+- Azure support in CitC
+    - basic support is there
+    - now looking into IB support
+    - no feedback yet from Matt on Hugo's PRs
+- Jörg: report on promoting EESSI on CIUK
+    - AWS contact was complaining about issues with getting software installed
+    - to follow up with Christian?
+- Thomas: should we do more talks about EESSI in 2022?
+    - Kenneth: makes sense, but only after completing some of the target milestones (like automated contribution workflow)?
