@@ -71,7 +71,7 @@
 
 #### Q&A
 
-- Azure support in CitC
+- Azure support in CitC (WIP by Hugo)
     - basic support is there
     - now looking into IB support
     - no feedback yet from Matt on Hugo's PRs
