@@ -53,6 +53,7 @@ Joining:
 - Michael Hübner (UBonn - HPC.NRW)
 - Erica Bianco (HPCNow!) - `@kErica`
 - Hugo Meiland (Microsoft Azure) - `@hmeiland`
+- Jörg Saßmannshausen (NHS/GSTT) - `@sassy-crick`
 
 ## Available infrastructure
 
