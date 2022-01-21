@@ -7,6 +7,9 @@
     - spending a couple of hours that week on one or more of the outlined tasks (in group)
     - take extensive notes (to integrate into documentation later)
 - https://github.com/EESSI/hackathons/tree/main/2022-01
+- show & tell meeting:
+  * slides: https://github.com/EESSI/meetings/blob/main/meetings/EESSI_hackathon_2022-01_show_and_tell.pdf
+  * recording: https://www.youtube.com/watch?v=pRjm8cayxi0
 
 ## Planned meetings
 
