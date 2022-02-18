@@ -2,7 +2,7 @@ Welcome to the EESSI meetings wiki!
 
 ## Next meetings
 
-* [EESSI/Azure monthly sync meeting: Fri Feb 18th 2021 - 15:00 UTC](https://github.com/EESSI/meetings/wiki/Azure-meeting-Nov-19-2021)
+* [EESSI/Azure monthly sync meeting: Fri Feb 18th 2021 - 15:00 UTC](https://github.com/EESSI/meetings/wiki/Azure-meeting-Feb-18-2022)
 * [online EESSI meeting: Thu Mar 3rd 2022 - 3pm CET (14:00 UTC)](https://github.com/EESSI/meetings/wiki/meeting-Feb-18-2022)
 
 ## Previous meetings
