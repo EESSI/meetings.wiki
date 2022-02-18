@@ -1,4 +1,4 @@
-# EESSI/Azure/SURF sync meeting 2021-11-19
+# EESSI/Azure/SURF sync meeting 2022-02-18
 
 ## Agenda
 
