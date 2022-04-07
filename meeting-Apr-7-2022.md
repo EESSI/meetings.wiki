@@ -58,7 +58,7 @@ The project will run for four years, partners for the EESSI side include Surf, U
 #### Upcoming events
 Sebastian will submit a proposal to BioHackathon tomorrow more focused on EasyBuild because the targeted audience is more biologists and bioinformaticians, but EESSI will be mentioned and used I hope.
 
-## Q&A
+#### Q&A
 - Jörg:
     - attended the UKCloud event and talked to StackHPC, they are very insterested in integrating/using EESSI.
     - tried to use `fuse-overlayfs 1.8.2` in a Rocky build container and it seems to work fine, so we should probably try to use this version in our EESSI containers as well.
