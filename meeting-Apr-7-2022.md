@@ -16,7 +16,7 @@
 
 ### Slides
 
-* available at https://github.com/EESSI/meetings/blob/main/meetings/EESSI%20_meeting_20220407.pdf
+* available at https://github.com/EESSI/meetings/blob/main/meetings/EESSI_meeting_20220407.pdf
 
 ### Meeting notes
 
