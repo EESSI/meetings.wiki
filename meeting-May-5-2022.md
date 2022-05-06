@@ -93,7 +93,7 @@
 
 #### OCRE CfP
 
-* Possible to get up to 500K in vouchers, which can be used for resources or consultancy
+* Possible to get up to 500K in vouchers for use with partner cloud provider, which can be used for resources or consultancy
 * No funding for personnel
   * Concern that this might bring bureaucratic overhead that will effort available to actually develop EESSI
 * To make a proper decision we should review the available information about the call
