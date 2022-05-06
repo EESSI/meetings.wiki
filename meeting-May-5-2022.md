@@ -93,7 +93,11 @@
 
 #### OCRE CfP
 
-- ...
+* Possible to get up to 500K in vouchers, which can be used for resources or consultancy
+* No funding for personnel
+  * Concern that this might bring bureaucratic overhead that will effort available to actually develop EESSI
+* To make a proper decision we should review the available information about the call
+  * Suggestion is schedule a call for early next week, those who attend should review the call information at https://ocre-project.eu/funding-opportunities/ocre-funding-and-procurement-call 
 
 #### Upcoming events
 
