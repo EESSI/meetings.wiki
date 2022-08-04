@@ -14,6 +14,63 @@
   - Upcoming events
   - Q&A
 
+### Slides
+
+* available at https://github.com/EESSI/meetings/blob/main/meetings/EESSI_meeting_20220804.pdf
+
 ### Meeting notes
 
-- live via https://hackmd.io/2oeOUjwbQIy5TrZaxihG-w
+*(by Kenneth)*
+
+
+#### Quick introduction by new people
+
+* Diebert van Rhijn (VU Amsterdam)
+
+#### EESSI-related meetings in last month
+
+- Azure/EESSI sync
+    - we haven't actually seen the OCRE project proposal that was submitted by Bechtle yet...
+
+#### Progress update per EESSI layer
+
+##### Filesystem layer
+
+*(see slides)*
+
+##### Compatibility layer
+
+*(see slides)*
+
+##### Software layer
+
+*(see slides)*
+
+##### Build-and-deploy bot
+
+*(see slides)*
+
+##### 2021.12 version of pilot repository + outlook to next pilot repository
+
+*(see slides)*
+
+#### AWS/Azure sponsored credits + OCRE project proposal
+
+- need for additional sponsored credits for AWS become more pressing
+    - we can cut down spending of credits a bit if needed to buy us more time
+    - get another bag of "bridge" credits should be easy if really needed...
+
+#### GSoC project on RISC-V support for Gentoo Prefix
+
+*(see slides)*
+
+- bootstrapping Gentoo Prefix on RISC-V works! \o/
+
+#### MultiXscale EU project
+
+- official confirmation expected in September
+- planning to give a detailed presentation about MultiXscale + relation to EESSI in coming months (Oct/Nov?)
+
+#### Q&A
+
+- ...
