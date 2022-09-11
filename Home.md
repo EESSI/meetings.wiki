@@ -4,7 +4,7 @@ Welcome to the EESSI meetings wiki!
 
 * [online EESSI meeting: Thu 6 Oct 2022 - 14:00 CEST (12:00 UTC)](https://github.com/EESSI/meetings/wiki/meeting-Oct-6-2022)
 * [online EESSI meeting: Thu 3 Nov 2022 - 14:00 CEST (12:00 UTC)](https://github.com/EESSI/meetings/wiki/meeting-Nov-3-2022)
-
+* [online EESSI meeting: Thu 1 Dec 2022 - 14:00 CEST (12:00 UTC)](https://github.com/EESSI/meetings/wiki/meeting-Dec-1-2022)
 
 ## Previous meetings
 
