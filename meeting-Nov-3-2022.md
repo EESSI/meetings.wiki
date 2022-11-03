@@ -16,7 +16,7 @@
 
 ### Slides
 
-* *coming soon*
+* https://github.com/EESSI/meetings/blob/main/meetings/EESSI_meeting_20221103.pdf
 
 ### Meeting notes
 
