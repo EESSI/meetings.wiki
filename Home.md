@@ -2,13 +2,18 @@ Welcome to the EESSI meetings wiki!
 
 ## Next meetings
 
-* [online EESSI meeting: Thu 1 Dec 2022 - 14:00 CEST (12:00 UTC)](https://github.com/EESSI/meetings/wiki/meeting-Dec-1-2022)
+* [online EESSI meeting: Thu 1 Dec 2022 - 14:00 CET (13:00 UTC)](https://github.com/EESSI/meetings/wiki/meeting-Dec-1-2022)
+* [online EESSI meeting: Thu 5 Jan 2023 - 14:00 CET (13:00 UTC)](https://github.com/EESSI/meetings/wiki/meeting-2023-Jan-5)
+* [online EESSI meeting: Thu 2 Feb 2023 - 14:00 CET (13:00 UTC)](https://github.com/EESSI/meetings/wiki/meeting-2023-02-02)
+* [online EESSI meeting: Thu 2 Mar 2023 - 14:00 CET (13:00 UTC)](https://github.com/EESSI/meetings/wiki/meeting-2023-03-02)
+* [online EESSI meeting: Thu 6 Apr 2023 - 14:00 CET (13:00 UTC)](https://github.com/EESSI/meetings/wiki/meeting-2023-04-06)
 
 ## Previous meetings
 
 ### 2022
 
-* [online EESSI meeting: Thu 3 Nov 2022 - 14:00 CEST (12:00 UTC)](https://github.com/EESSI/meetings/wiki/meeting-Nov-3-2022)
+* [online EESSI meeting: Thu 3 Nov 2022 - 14:00 CET (13:00 UTC)](https://github.com/EESSI/meetings/wiki/meeting-Nov-3-2022)
+* [EESSI/Azure sunc meeting: Fri 28 Oct 2022 - 15:00 CET](https://github.com/EESSI/meetings/wiki/Azure-meeting-Oct-28-2022)
 * [online EESSI meeting: Thu 6 Oct 2022 - 14:00 CEST (12:00 UTC)](https://github.com/EESSI/meetings/wiki/meeting-Oct-6-2022)
 * [online EESSI meeting: Thu 1 Sep 2022 - 14:00 CEST (12:00 UTC)](https://github.com/EESSI/meetings/wiki/meeting-Sep-1-2022)
 * [online EESSI meeting: Thu 4 Aug 2022 - 14:00 CEST (12:00 UTC)](https://github.com/EESSI/meetings/wiki/meeting-Aug-4-2022)
