@@ -59,14 +59,14 @@ HBv3 -> Milan-X
     - out-of-office most of Fri 16 Dec
     - out-of-office Mon 19 Dec pm
 - Alan
-    - 
+    - ...
 - Thomas
     - 14: 10-14, 15: 10-16 (16-17 XALT monthly), 16: 9-15, 19: 9-10, 12:30-15, 20: 9-15, 21: 9-10, 12:30-15
     - evenings / weekend
 - Bob
     - afk on Wed 14 Dec
 - Jure
-    - 
+    - ...
 - Sebastien
     - may have some time on Thursday without network in the morning
     - several meetings along the day on Friday 16 Dec
@@ -75,9 +75,9 @@ HBv3 -> Milan-X
 - Hugo
     - oof on Friday 16 Dec
 - Michael
-    -
+    - ...
 - Bob
-    -
+    - ...
 
 ## Tasks
 
