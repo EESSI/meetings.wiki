@@ -76,8 +76,6 @@ HBv3 -> Milan-X
     - oof on Friday 16 Dec
 - Michael
     - ...
-- Bob
-    - ...
 
 ## Tasks
 
