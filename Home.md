@@ -10,6 +10,7 @@ Welcome to the EESSI meetings wiki!
 
 ### 2023
 
+* [EESSI/Azure sync meeting: Fri 20 Jan 2023 - 16:30 CET](https://github.com/EESSI/meetings/wiki/Azure-meeting-2023-01-20)
 * [EESSI/AWS sync meeting: Wed 11 Jan 2023 - 13:00 UTC](https://github.com/EESSI/meetings/wiki/AWS-meeting-2023-01-11))
 * [online EESSI meeting: Thu 5 Jan 2023 - 14:00 CET (13:00 UTC)](https://github.com/EESSI/meetings/wiki/meeting-2023-Jan-5)
 
