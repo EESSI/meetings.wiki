@@ -33,7 +33,7 @@
             - usage could be extracted from S3 logs
             - productivity of build infrastructure - how much stuff was built via AWS vs some other way
         - integration with ParallelCluster
-            - getting access to EESSI is basically just a matter of CVMFS
+            - getting access to EESSI is basically just a matter of installing+configuring CVMFS
             - see script at https://github.com/EESSI/eessi-demo/blob/main/scripts/install_cvmfs_x86_64_Ubuntu.sh
 - urgent need for additional sponsored AWS credits
     - currently only $2.3k left, just enough for Jan'23 with current activities
