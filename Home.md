@@ -12,6 +12,7 @@ Welcome to the EESSI meetings wiki!
 
 ### 2023
 
+* [EESSI sync meeting on software testing: Thu 30 Mar 2023 - 14:00 CEST](https://github.com/EESSI/meetings/wiki/Sync-meeting-on-EESSI-test-suite-(2023-03-30))
 * [EESSI sync meeting on software testing: Fri 10 Mar 2023 - 10:00 CET](https://github.com/EESSI/meetings/wiki/Sync-meeting-on-EESSI-test-suite-(2023-03-10))
 * [EESSI/Australian BioCommons BYOD meeting: Fri 10 Mar 2023 - 09:00 CET](https://github.com/EESSI/meetings/wiki/Meeting-with-BioCommons-(2023-03-10))
 * [EESSI/AWS sync meeting: Thu 9 Mar 2023 - 13:00 UTC](https://github.com/EESSI/meetings/wiki/AWS-meeting-2023-03-09)
