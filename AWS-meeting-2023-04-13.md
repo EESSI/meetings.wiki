@@ -24,7 +24,7 @@
 - MultiXscale EuroHPC project is now on the rails
     - kickoff meeting was on 20-23 March'23
         - see https://www.multixscale.eu/wp-content/uploads/2023/04/MultiXscale-Kick-off-meeting_Press-Release_vf.pdf
-        - post at EuroHPC Summit: https://www.multixscale.eu/wp-content/uploads/2023/03/32-Poster-MultiXscale.pdf
+        - poster at EuroHPC Summit: https://www.multixscale.eu/wp-content/uploads/2023/03/32-Poster-MultiXscale.pdf
             - which questions were raised by people visiting the poster?
         - CASTIEL2 coordination project for EuroHPC CoEs and NCCs
 - primary goals for EESSI in coming weeks/months
