@@ -11,7 +11,7 @@ Welcome to the EESSI meetings wiki!
 
 ### 2023
 
-* (2023-04-13))[EESSI/AWS sync meeting: Thu 13 Apr 2023 - 12:00 UTC](https://github.com/EESSI/meetings/wiki/AWS-meeting-2023-04-13)
+* [EESSI/AWS sync meeting: Thu 13 Apr 2023 - 12:00 UTC](https://github.com/EESSI/meetings/wiki/AWS-meeting-2023-04-13)
 * [EESSI sync meeting on compat layer: Tue 11 Apr 2023](https://github.com/EESSI/meetings/wiki/Sync-meeting-on-EESSI-compat-layer-(2023-04-11))
 * [online EESSI meeting: Thu 6 Apr 2023 - 14:00 CEST (12:00 UTC)](https://github.com/EESSI/meetings/wiki/meeting-2023-04-06)
 * [EESSI sync meeting on software testing: Thu 30 Mar 2023 - 14:00 CEST](https://github.com/EESSI/meetings/wiki/Sync-meeting-on-EESSI-test-suite-(2023-03-30))
