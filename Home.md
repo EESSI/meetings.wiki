@@ -9,6 +9,7 @@ Welcome to the EESSI meetings wiki!
 
 ### 2023
 
+* [EESSI bot tutorial meeting: 23 June 2023](https://github.com/EESSI/meetings/wiki/Sync-meeting-on-EESSI-software-layer-(2023-06-23))
 * [EESSI/Azure sync meeting: Mon 19 June 2023 - 12:00 UTC](https://github.com/EESSI/meetings/wiki/Azure-meeting-2023-06-19)
 * [EESSI sync meeting on 2023.06 compat + software layer: 14 June 2023](https://github.com/EESSI/meetings/wiki/Sync-meeting-on-EESSI-software-layer-(2023-06-14))
 * [EESSI/AWS sync meeting: Thu 8 June Apr 2023 - 12:00 UTC](https://github.com/EESSI/meetings/wiki/AWS-meeting-2023-06-08)
