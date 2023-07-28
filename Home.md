@@ -8,6 +8,7 @@ Welcome to the EESSI meetings wiki!
 
 ### 2023
 
+* [EESSI sync meeting on software testing: 27 July 2023](https://github.com/EESSI/meetings/wiki/Sync-meeting-on-software-testing-(27%E2%80%9007%E2%80%902023))
 * [EESSI sync meeting on software testing: 13 July 2023](https://github.com/EESSI/meetings/wiki/EESSI-Sync-meeting-on-software-testing-13%E2%80%9007%E2%80%902023)
 * [online EESSI meeting: Thu 6 Jul 2023 - 14:00 CEST (12:00 UTC)](https://github.com/EESSI/meetings/wiki/meeting-2023-07-06)
 * [EESSI sync meeting on software testing: 28 June 2023](https://github.com/EESSI/meetings/wiki/Sync-meeting-on-EESSI-test-suite-(2023-06-28))
