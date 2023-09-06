@@ -11,6 +11,7 @@ Welcome to the EESSI meetings wiki!
 
 ### 2023
 
+* [EESSI sync meeting on EESSI Software layer: 5 Sep 2023](https://github.com/EESSI/meetings/wiki/Sync-meeting-on-EESSI-Software-layer-(2023-09-05))
 * [EESSI sync meeting on software testing: 25 Aug 2023](https://github.com/EESSI/meetings/wiki/Sync-meeting-on-EESSI-test-suite-(2023-08-25))
 * [EESSI/Azure sync meeting: Mon 21 Aug 2023 - 12:00 UTC](https://github.com/EESSI/meetings/wiki/Azure-meeting-2023-08-21)
 * [EESSI sync meeting on software testing: 9 Aug 2023](https://github.com/EESSI/meetings/wiki/Sync-meeting-on-EESSI-test-suite-(2023-08-09))
