@@ -51,6 +51,7 @@ attending: Kenneth, Alan, Thomas, Lara
                 - make sure your Terraform Cloud account has a GitHub OAuth token, see https://app.terraform.io/app/settings/tokens
                 - then connect TC to it
                     - create new workspace in default project via https://app.terraform.io/app/EESSI/workspaces/new
+                    - apply variable set so AWS or Azure credentials are available
                 - populate repo
                     - download appropriate release tarball (see https://github.com/ComputeCanada/magic_castle/releases)
             - only people who have access to the TC workspace can confirm that plans generated based on commits to GitHub repo
