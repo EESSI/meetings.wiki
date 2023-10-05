@@ -11,10 +11,12 @@ Welcome to the EESSI meetings wiki!
 
 ### 2023
 
+* [EESSI sync meeting on software testing: 4 Oct 2023](https://github.com/EESSI/meetings/wiki/Sync-meeting-on-EESSI-test-suite-(2023-10-04))
 * [CVMFS coordination meeting: 2 Oct 2023](https://github.com/EESSI/meetings/wiki/CVMFS-coordination-meeting-2023-10-02)
 * [sync meeting on Magic Castle clusters for EESSI: 26 Sept 2023](https://github.com/EESSI/meetings/wiki/Magic-Castle-EESSI-2023-09-26)
 * [EESSI/SKA meeting: 25 Sept 2023](https://github.com/EESSI/meetings/wiki/EESSI-SKA-2023-09-25)
 * [sync meeting on Magic Castle clusters for EESSI: 21 Sept 2023](https://github.com/EESSI/meetings/wiki/Magic-Castle-EESSI-2023-09-21)
+* [EESSI sync meeting on software testing: 20 Sep 2023](https://github.com/EESSI/meetings/wiki/Sync-meeting-on-EESSI-test-suite-(2023-09-20))
 * [online sync meeting on EESSI Software layer: 12 Sep 2023](https://github.com/EESSI/meetings/wiki/Sync-meeting-on-EESSI-Software-layer-(2023-09-12))
 * [online EESSI meeting: Thu 7 Sep 2023 - 14:00 CEST (12:00 UTC)](https://github.com/EESSI/meetings/wiki/meeting-2023-09-07)
 * [EESSI sync meeting on software testing: 6 Sep 2023](https://github.com/EESSI/meetings/wiki/Sync-meeting-on-EESSI-test-suite-(2023-09-06))
