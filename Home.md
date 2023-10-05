@@ -2,15 +2,14 @@ Welcome to the EESSI meetings wiki!
 
 ## Next meetings
 
-* [online EESSI meeting: Thu 7 Sep 2023 - 14:00 CEST (12:00 UTC)](https://github.com/EESSI/meetings/wiki/meeting-2023-09-07)
-* [online EESSI meeting: Thu 5 Oct 2023 - 14:00 CEST (12:00 UTC)](https://github.com/EESSI/meetings/wiki/meeting-2023-10-05)
-* [online EESSI meeting: Thu 2 Nov 2023 - 14:00 CEST (12:00 UTC)](https://github.com/EESSI/meetings/wiki/meeting-2023-11-02)
-* [online EESSI meeting: Thu 7 Dec 2023 - 14:00 CEST (12:00 UTC)](https://github.com/EESSI/meetings/wiki/meeting-2023-12-07)
+* [online EESSI meeting: Thu 2 Nov 2023 - 14:00 CET (13:00 UTC)](https://github.com/EESSI/meetings/wiki/meeting-2023-11-02)
+* [online EESSI meeting: Thu 7 Dec 2023 - 14:00 CET (13:00 UTC)](https://github.com/EESSI/meetings/wiki/meeting-2023-12-07)
 
 ## Previous meetings
 
 ### 2023
 
+* [online EESSI meeting: Thu 5 Oct 2023 - 14:00 CEST (12:00 UTC)](https://github.com/EESSI/meetings/wiki/meeting-2023-10-05)
 * [EESSI sync meeting on software testing: 4 Oct 2023](https://github.com/EESSI/meetings/wiki/Sync-meeting-on-EESSI-test-suite-(2023-10-04))
 * [sync meeting on Magic Castle clusters for EESSI: 4 Oct 2023](https://github.com/EESSI/meetings/wiki/Magic-Castle-EESSI-2023-10-04)
 * [sync meeting on EESSI Software layer: 3 Oct 2023](https://github.com/EESSI/meetings/wiki/Sync-meeting-on-EESSI-Software-layer-(2023-10-03))
