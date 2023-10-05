@@ -11,6 +11,7 @@ Welcome to the EESSI meetings wiki!
 
 ### 2023
 
+* [CVMFS coordination meeting: 2 Oct 2023](https://github.com/EESSI/meetings/wiki/CVMFS-coordination-meeting-2023-10-02)
 * [sync meeting on Magic Castle clusters for EESSI: 26 Sept 2023](https://github.com/EESSI/meetings/wiki/Magic-Castle-EESSI-2023-09-26)
 * [EESSI/SKA meeting: 25 Sept 2023](https://github.com/EESSI/meetings/wiki/EESSI-SKA-2023-09-25)
 * [sync meeting on Magic Castle clusters for EESSI: 21 Sept 2023](https://github.com/EESSI/meetings/wiki/Magic-Castle-EESSI-2023-09-21)
