@@ -9,6 +9,7 @@ Welcome to the EESSI meetings wiki!
 
 ### 2023
 
+* [sync meeting on Magic Castle clusters for EESSI: 11 Oct 2023](https://github.com/EESSI/meetings/wiki/Magic-Castle-EESSI-2023-10-11)
 * [online EESSI meeting: Thu 5 Oct 2023 - 14:00 CEST (12:00 UTC)](https://github.com/EESSI/meetings/wiki/meeting-2023-10-05)
 * [EESSI sync meeting on software testing: 4 Oct 2023](https://github.com/EESSI/meetings/wiki/Sync-meeting-on-EESSI-test-suite-(2023-10-04))
 * [sync meeting on Magic Castle clusters for EESSI: 4 Oct 2023](https://github.com/EESSI/meetings/wiki/Magic-Castle-EESSI-2023-10-04)
