@@ -1,7 +1,6 @@
 see https://indico.cern.ch/category/5485
 
 next meetings:
-- Mon 13 Nov 2023
 - Mon 11 Dec 2023
 - Mon 22 Jan 2024
 
