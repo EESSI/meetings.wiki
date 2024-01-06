@@ -10,11 +10,13 @@ Welcome to the EESSI meetings wiki!
 
 ### 2023
 
+* [sync meeting on GPU support: 20 Dec 2023](https://github.com/EESSI/meetings/wiki/EESSI-GPU-support-2023-12-20)
 * [EESSI/Azure sync meeting: Mon 18 Dec 2023 - 15:30 UTC](https://github.com/EESSI/meetings/wiki/Azure-meeting-2023-12-18)
 * [EESSI/SKA meeting: 12 Dec 2023](https://github.com/EESSI/meetings/wiki/EESSI-SKA-2023-12-12)
 * [online EESSI meeting: Fri 8 Dec 2023 - 14:00 CET (13:00 UTC)](https://github.com/EESSI/meetings/wiki/meeting-2023-12-08)
 * [EESSI sync meeting on software testing: 6 Dec 2023](https://github.com/EESSI/meetings/wiki/Sync-meeting-on-EESSI-test-suite-(2023-12-06))
 * [EESSI sync meeting on software testing: 22 Nov 2023](https://github.com/EESSI/meetings/wiki/Sync-meeting-on-EESSI-test-suite-(2023-11-22))
+* [sync meeting on GPU support: 21 Nov 2023](https://github.com/EESSI/meetings/wiki/EESSI-GPU-support-2023-11-21)
 * [CVMFS coordination meeting: 13 Nov 2023](https://github.com/EESSI/meetings/wiki/CVMFS-coordination-meeting-2023-11-13)
 * [EESSI sync meeting on software testing: 8 Nov 2023](https://github.com/EESSI/meetings/wiki/Sync-meeting-on-EESSI-test-suite-(2023-11-08))
 * [online EESSI meeting: Thu 2 Nov 2023 - 14:00 CET (13:00 UTC)](https://github.com/EESSI/meetings/wiki/meeting-2023-11-02)
