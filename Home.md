@@ -2,7 +2,9 @@ Welcome to the EESSI meetings wiki!
 
 ## Next meetings
 
-* [online EESSI meeting: Thu 4 Jan 2024 - 14:00 CET (13:00 UTC)](https://github.com/EESSI/meetings/wiki/meeting-2024-01-04)
+* [online EESSI meeting: Thu 11 Jan 2024 - 14:00 CET (13:00 UTC)](https://github.com/EESSI/meetings/wiki/meeting-2024-01-11)
+* [online EESSI meeting: Thu 8 Feb 2024 - 14:00 CET (13:00 UTC)](https://github.com/EESSI/meetings/wiki/meeting-2024-02-08)
+* [online EESSI meeting: Thu 7 Mar 2024 - 14:00 CET (13:00 UTC)](https://github.com/EESSI/meetings/wiki/meeting-2024-03-07)
 
 ## Previous meetings
 
