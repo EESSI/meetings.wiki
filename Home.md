@@ -9,6 +9,7 @@ Welcome to the EESSI meetings wiki!
 
 ### 2024
 
+* [EESSI/Azure sync meeting: Mon 15 Jan 2024 - 15:30 UTC](https://github.com/EESSI/meetings/wiki/Azure-meeting-2024-01-15)
 * [sync meeting on development of build-and-deploy bot: Fri 12 Jan 2024](https://github.com/EESSI/meetings/wiki/bot-sync-meeting-2024-01-12)
 * [online EESSI meeting: Thu 11 Jan 2024 - 14:00 CET (13:00 UTC)](https://github.com/EESSI/meetings/wiki/meeting-2024-01-11)
 
