@@ -68,7 +68,7 @@
         - could be a step towards having a more general web interface that provides an overview of all build jobs/open PRs
     - make bot less "chatty" ([issue #159](https://github.com/EESSI/eessi-bot-software-layer/issues/159))
     - bot should warn when something that was built successfully before is being rebuilt
-        - maybe it should even refuse to rebuild, unless a (new) `rebuild` command is used instead
+        - maybe it should even refuse to rebuild, unless a (new) `rebuild` command is used instead ([issue #92](https://github.com/EESSI/eessi-bot-software-layer/issues/92))
         - => need to open issue on this
     - implement extra test phase in bot
         - overlay should not be writable in this case!
