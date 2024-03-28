@@ -9,6 +9,7 @@ Welcome to the EESSI meetings wiki!
 
 ### 2024
 
+* [EESSI sync meeting on software testing: 28 March 2024](https://github.com/EESSI/meetings/wiki/Sync-meeting-on-EESSI-test-suite-(2024-03-28))
 * [EESSI sync meeting on software testing: 14 March 2024](https://github.com/EESSI/meetings/wiki/Sync-meeting-on-EESSI-test-suite-(2024-03-14))
 * [EESSI/AWS sync meeting: Thu 14 Mar 2024 - 13:00 UTC](https://github.com/EESSI/meetings/wiki/AWS-meeting-2024-03-14)
 * [online EESSI meeting: Thu 7 Mar 2024 - 14:00 CET (13:00 UTC)](https://github.com/EESSI/meetings/wiki/meeting-2024-03-07)
