@@ -2,13 +2,17 @@ Welcome to the EESSI meetings wiki!
 
 ## Next meetings
 
-* [online EESSI meeting: Thu 4 Apr 2024 - 14:00 CEST (13:00 UTC)](https://github.com/EESSI/meetings/wiki/meeting-2024-04-04)
-* [online EESSI meeting: Thu 2 May 2024 - 14:00 CEST (13:00 UTC)](https://github.com/EESSI/meetings/wiki/meeting-2024-05-02)
+* [online EESSI meeting: Thu 2 May 2024 - 14:00 CEST (12:00 UTC)](https://github.com/EESSI/meetings/wiki/meeting-2024-05-02)
+* [online EESSI meeting: Thu 6 June 2024 - 14:00 CEST (12:00 UTC)](https://github.com/EESSI/meetings/wiki/meeting-2024-06-06)
+* [online EESSI meeting: Thu 4 July 2024 - 14:00 CEST (12:00 UTC)](https://github.com/EESSI/meetings/wiki/meeting-2024-07-04)
+* [online EESSI meeting: Thu 1 Aug 2024 - 14:00 CEST (12:00 UTC)](https://github.com/EESSI/meetings/wiki/meeting-2024-08-01)
+
 
 ## Previous meetings
 
 ### 2024
 
+* [online EESSI meeting: Thu 4 Apr 2024 - 14:00 CEST (12:00 UTC)](https://github.com/EESSI/meetings/wiki/meeting-2024-04-04)
 * [EESSI sync meeting on software testing: 28 March 2024](https://github.com/EESSI/meetings/wiki/Sync-meeting-on-EESSI-test-suite-(2024-03-28))
 * [EESSI sync meeting on software testing: 14 March 2024](https://github.com/EESSI/meetings/wiki/Sync-meeting-on-EESSI-test-suite-(2024-03-14))
 * [EESSI/AWS sync meeting: Thu 14 Mar 2024 - 13:00 UTC](https://github.com/EESSI/meetings/wiki/AWS-meeting-2024-03-14)
