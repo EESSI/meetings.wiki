@@ -1,4 +1,4 @@
-# EESSI Task 5.4 - public dashboard
+# Public dashboard for EESSI (MultiXscale Task 5.4)
 
 ## Meeting 2024-05-03
 
