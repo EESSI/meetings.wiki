@@ -11,6 +11,7 @@ Welcome to the EESSI meetings wiki!
 
 ### 2024
 
+* [EESSI sync meeting on software testing: 3 May 2024](https://github.com/EESSI/meetings/wiki/Sync-meeting-on-EESSI-test-suite-(2024-05-03))
 * [meeting on public dashboard - Fri 3 May - 14:00 CEST](https://github.com/EESSI/meetings/wiki/meeting-public-dashboard-2024-05-03)
 * [online EESSI meeting: Thu 2 May 2024 - 14:00 CEST (12:00 UTC)](https://github.com/EESSI/meetings/wiki/meeting-2024-05-02)
 * [EESSI/Azure sync meeting: Mon 15 Apr 2024 - 15:30 UTC](https://github.com/EESSI/meetings/wiki/Azure-meeting-2024-04-15)
