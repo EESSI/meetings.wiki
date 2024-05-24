@@ -18,11 +18,10 @@
 
 ## Slides
 
-- see [meeting slides](https://github.com/EESSI/meetings/blob/75c2dc0e00caf24bbcff4c3929fd5fc7539ad9b9/meetings/EESSI-dev.eessi.io-discussion-20240524.pdf)
+- see [meeting slides (PDF)](https://github.com/EESSI/meetings/blob/75c2dc0e00caf24bbcff4c3929fd5fc7539ad9b9/meetings/EESSI-dev.eessi.io-discussion-20240524.pdf)
 
-## Recap on production repo
+## Meeting notes
 
-* See slides (PDF export will be provided)
 * scripts used by the bot should be under control of us (who manage/run the bot)
     * scripts used by bot could live in `dev.eessi.io` GitHub repo
     * builds could be triggered by repo managed by developers
