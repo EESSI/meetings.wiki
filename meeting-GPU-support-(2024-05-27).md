@@ -49,6 +49,7 @@ Present: Bob, Jurij, Davide, Thomas, Lara, Richard, Pedro, Kenneth, Julián
         - you compile for arch and can also support multiple compute capabilities
             - only single arch supported without JIT compilation
             - big fat binaries
+        - More on understanding CUDA fat binaries & JIT https://developer.nvidia.com/blog/cuda-pro-tip-understand-fat-binaries-jit-caching/
 - start with GROMACS as initial GPU app?
     - Work has already been done for PyTorch (by Thomas)
     - Alphafold next perhaps (requires TensorFlow)
