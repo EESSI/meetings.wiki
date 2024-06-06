@@ -11,6 +11,7 @@ Welcome to the EESSI meetings wiki!
 
 ### 2024
 
+* [EESSI sync meeting on software testing: 23 May 2024](https://github.com/EESSI/meetings/wiki/Sync-meeting-on-EESSI-test-suite-(2024-05-23))
 * [sync meeting on GPU support in EESSI: 27 May 2024](https://github.com/EESSI/meetings/wiki/meeting-GPU-support-(2024-05-27))
 * [dev.eessi.io discussion: 24 May 2024](https://github.com/EESSI/meetings/wiki/dev.eessi.io-discussion-(2024-05-24))
 * [EESSI sync meeting on software testing: 3 May 2024](https://github.com/EESSI/meetings/wiki/Sync-meeting-on-EESSI-test-suite-(2024-05-03))
