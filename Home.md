@@ -9,7 +9,9 @@ Welcome to the EESSI meetings wiki!
 ## Previous meetings
 
 ### 2024
+
 * [Sync meeting on EESSI CVMFS monitoring dashboard](https://github.com/EESSI/meetings/wiki/Sync-meeting-on-EESSI-CVMFS-monitoring-dashboard-(2024-06-14))
+* [sync meeting on development of build-and-deploy bot: Fri 14 Jun 2024](https://github.com/EESSI/meetings/wiki/bot-sync-meeting-2024-06-14)
 * [EESSI sync meeting on software testing: 13 June 2024](https://github.com/EESSI/meetings/wiki/Sync-meeting-on-EESSI-test-suite-(2024-06-13))
 * [online EESSI meeting: Thu 6 June 2024 - 14:00 CEST (12:00 UTC)](https://github.com/EESSI/meetings/wiki/meeting-2024-06-06)
 * [EESSI sync meeting on software testing: 23 May 2024](https://github.com/EESSI/meetings/wiki/Sync-meeting-on-EESSI-test-suite-(2024-05-23))
