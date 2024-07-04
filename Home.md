@@ -2,14 +2,17 @@ Welcome to the EESSI meetings wiki!
 
 ## Next meetings
 
-* [online EESSI meeting: Thu 4 July 2024 - 14:00 CEST (12:00 UTC)](https://github.com/EESSI/meetings/wiki/meeting-2024-07-04)
-* [online EESSI meeting: Thu 1 Aug 2024 - 14:00 CEST (12:00 UTC)](https://github.com/EESSI/meetings/wiki/meeting-2024-08-01)
+* *(no EESSI update meeting on 1 Aug 2024 due to summer break)*
+* [online EESSI meeting: Thu 5 Sept 2024 - 14:00 CEST (12:00 UTC)](https://github.com/EESSI/meetings/wiki/meeting-2024-09-05)
+* [online EESSI meeting: Thu 3 Oct 2024 - 14:00 CEST (12:00 UTC)](https://github.com/EESSI/meetings/wiki/meeting-2024-10-03)
+* [online EESSI meeting: Thu 7 Nov 2024 - 14:00 CET (13:00 UTC)](https://github.com/EESSI/meetings/wiki/meeting-2024-11-07)
 
 
 ## Previous meetings
 
 ### 2024
 
+* [online EESSI meeting: Thu 4 July 2024 - 14:00 CEST (12:00 UTC)](https://github.com/EESSI/meetings/wiki/meeting-2024-07-04)
 * [EESSI sync meeting on software testing: 27 June 2024](https://github.com/EESSI/meetings/wiki/Sync-meeting-on-EESSI-test-suite-(2024-06-27))
 * [Sync meeting on EESSI CVMFS monitoring dashboard: 14 June 2024](https://github.com/EESSI/meetings/wiki/Sync-meeting-on-EESSI-CVMFS-monitoring-dashboard-(2024-06-14))
 * [sync meeting on development of build-and-deploy bot: Fri 14 Jun 2024](https://github.com/EESSI/meetings/wiki/bot-sync-meeting-2024-06-14)
