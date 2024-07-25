@@ -4,7 +4,9 @@
 
 - every 2 weeks on Thursday at 14:00 CE(S)T
 - next meetings:
-    - Thu 8 Aug'24 14:00 CEST (Caspar, Satish, Sam (maybe), Lara/Kenneth?)
+    - Thu 11 July'24 14:00 CEST (Flemish holiday -> cancel???)
+    - Thu 25 July'24 14:00 CEST (excused: Kenneth, Lara)
+    - Thu 8 Aug'24 14:00 CEST
 
 ---
 
