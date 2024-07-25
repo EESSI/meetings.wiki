@@ -1,3 +1,13 @@
+# EESSI test suite sync meetings
+
+## Planning
+
+- every 2 weeks on Thursday at 14:00 CE(S)T
+- next meetings:
+    - Thu 8 Aug'24 14:00 CEST (Caspar, Satish, Sam (maybe), Lara/Kenneth?)
+
+---
+
 ## Meeting (2024-07-25)
 
 Attending: Sam Moors, Caspar van Leeuwen
