@@ -2,6 +2,10 @@
 
 ## Meeting 2024-08-09
 
+- attending:
+    - SURF: Casper, Satish, Maksim
+    - UGent: Kenneth, Lara
+
 - matrix overview of test results
     - software as rows, systems/partitions as columns
     - could be made clickable to "zoom in"
