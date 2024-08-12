@@ -40,6 +40,7 @@ Attending: Sam Moors, Caspar van Leeuwen, Lara Peeters, Satish Kamath
     - Suggestion: run `top` and dump info to figure out max memory useage, e.g. `for i in {1..4}; do sleep 0.1 && top -b -n1 | grep "MiB Mem" ; done > cron.txt` or for a specific process `for i in {1..4}; do sleep 0.1 && top -b -n1 -p <pid>; done > cron.txt`. More info: https://www.tecmint.com/save-top-command-output-to-a-file/
     - Suggestion 2: get it directly from `/proc/<pid>/status`
     - Suggestion 3: get the maximum useage from the C-group at the end of the job `cat /sys/fs/cgroup/memory/$(</proc/self/cpuset)/memory.max_usage_in_bytes`
+    - EDIT 12-08-2024 by Caspar: I've tested all those options, only suggestion 3 works. (1) gives you total memory useage on the node - including OS processes, other users (if it's a shared node) etc. That's not representative for what the application needs, and OS processes do not have to be included in e.g. a SLURM memory request. (2) doesn't work because `cat /proc/<pid>/status` only gives you one sample of the memory useage, at the moment you cat the file. If you execute it after the parallel command has finished, that file doesn't exist anymore, so that also fails. Option (3) _seems_ to return a reasonable number for LAMMPS (2.8 GB for 24 ranks). I haven't tested it's reliability, but I could double check against the memory requests we do for e.g. CP2K (where Sam has tested the requirements pretty extensively).
 
 - OpenFOAM test
     - Satish has a test that works, but no ReFrame test => No progress
