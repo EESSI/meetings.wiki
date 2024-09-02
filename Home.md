@@ -11,6 +11,7 @@ Welcome to the EESSI meetings wiki!
 ## Previous meetings
 
 ### 2024
+* [Sync meeting on monitoring server for EESSI: 30 Aug 2024](https://github.com/EESSI/meetings/wiki/Sync-meeting-on-EESSI-CVMFS-monitoring-dashboard-(2024-08-30))
 * [Sync meeting on EESSI CVMFS monitoring dashboard: 14 June 2024](https://github.com/EESSI/meetings/wiki/Sync-meeting-on-EESSI-CVMFS-monitoring-dashboard-(2024-08-30))
 * [EESSI sync meeting on software testing: 8 Aug 2024](https://github.com/EESSI/meetings/wiki/Sync-meeting-on-EESSI-test-suite-(2024-08-08))
 * [EESSI sync meeting on software testing: 25 July 2024](https://github.com/EESSI/meetings/wiki/Sync-meeting-on-EESSI-test-suite-(2024-07-25))
