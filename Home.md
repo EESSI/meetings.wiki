@@ -11,6 +11,7 @@ Welcome to the EESSI meetings wiki!
 
 ### 2024
 
+* [EESSI sync meeting on software testing: 22 Aug 2024](https://github.com/EESSI/meetings/wiki/Sync-meeting-on-EESSI-test-suite-(2024-09-19))
 * [EESSI/Azure sync meeting: Mon 18 Sept 2024 - 14:30 UTC](https://github.com/EESSI/meetings/wiki/Azure-meeting-2024-09-18)
 * [online EESSI meeting: Thu 5 Sept 2024 - 14:00 CEST (12:00 UTC)](https://github.com/EESSI/meetings/wiki/meeting-2024-09-05)
 * [Sync meeting on EESSI CVMFS monitoring dashboard: 30 Aug 2024](https://github.com/EESSI/meetings/wiki/Sync-meeting-on-EESSI-CVMFS-monitoring-dashboard-(2024-08-30))
