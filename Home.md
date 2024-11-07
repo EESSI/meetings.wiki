@@ -4,6 +4,8 @@ Welcome to the EESSI meetings wiki!
 
 * *(as of September 2024, online EESSI meetings will take place every other month!)*
 * [online EESSI meeting: Thu **9 Jan (!)** 2025 - 14:00 CET (13:00 UTC)](https://github.com/EESSI/meetings/wiki/meeting-2025-01-09)
+* [online EESSI meeting: Thu 6 Mar 2025 - 14:00 CET (13:00 UTC)](https://github.com/EESSI/meetings/wiki/meeting-2025-03-06)
+* [online EESSI meeting: Thu 1 May 2025 - 14:00 CEST (12:00 UTC)](https://github.com/EESSI/meetings/wiki/meeting-2025-05-01)
 
 
 ## Previous meetings
