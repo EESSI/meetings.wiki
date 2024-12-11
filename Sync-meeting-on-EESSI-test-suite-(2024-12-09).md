@@ -11,7 +11,7 @@
 
 ## Meeting (2024-12-09)
 
-Attending: Sam, Satish, Caspar
+Attending: Sam, Satish, Lara, Caspar
 
 - Merged PRs
     - Collect additional info in mixin [#206](https://github.com/EESSI/test-suite/pull/206)
