@@ -4,7 +4,6 @@
 
 - every 2 weeks on Thursday at 14:00 CE(S)T
 - next meetings:
-    - 11 December 16:00-17:00 => should work for Sam, Satish, Caspar, Lara
     - 9 January 15:30-16:30 => should work for Sam, Satish, Caspar (not for Lara)
 
 ---
