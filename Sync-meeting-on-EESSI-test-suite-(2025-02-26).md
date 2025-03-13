@@ -10,7 +10,7 @@
 
 ## Meeting (2025-02-26)
 
-Attending: ...
+Attending: Sam, Lara, Satish, Caspar
 
 - Merged PRs
     - use readonly_files #220
