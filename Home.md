@@ -15,6 +15,7 @@ Welcome to the EESSI meetings wiki!
 * [online EESSI meeting: Thu 6 Mar 2025 - 14:00 CET (13:00 UTC)](https://github.com/EESSI/meetings/wiki/meeting-2025-03-06)
 * [EESSI sync meeting on ROCm support: Fri 21 Feb 2025](https://github.com/EESSI/meetings/wiki/Sync-meeting-on-EESSI-ROCm-support-(2025-02-21))
 * [EESSI/Azure sync meeting: Mon 20 Jan 2025 - 14:30 UTC](https://github.com/EESSI/meetings/wiki/Azure-meeting-2025-01-20)
+* [EESSI sync meeting on software testing: 09 Jan 2025](https://github.com/EESSI/meetings/wiki/Sync-meeting-on-EESSI-test-suite-(2025-01-09))
 * [online EESSI meeting: Thu 9 Jan 2025 - 14:00 CET (13:00 UTC)](https://github.com/EESSI/meetings/wiki/meeting-2025-01-09)
 
 ### 2024
