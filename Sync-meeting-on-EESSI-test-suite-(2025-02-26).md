@@ -41,7 +41,3 @@ Attending: ...
         - Caspar will check for GROMACS on Snellius if they fail
         - Suggestion for #242: could be SLURM environments that get set _somewhere_, Lara will dump them and check.
  
-- TODO
-    - API docs: Caspar will implement the changes himself
-    - Satish will explore Stream
-    - To get more adoption we should probably present the test suite on the EB user meeting, and promote it also as something that can test local module stacks
