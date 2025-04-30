@@ -2,7 +2,6 @@
 
 - every 2 weeks on Thursday at 14:00 CE(S)T
 - next meetings:
-    - 28th April 2025: Sam, Lara, Satish, Caspar should all be able to make it.
     - 15th May 2025: Sam, Lara, Satish, Caspar should all be able to make it.
 
 ---
