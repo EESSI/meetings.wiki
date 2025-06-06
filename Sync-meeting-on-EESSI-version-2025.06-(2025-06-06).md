@@ -1,5 +1,3 @@
-# EESSI 2025.06 sync meeting (2025-06-06)
-
 Attendees: Bob, Pedro, Thomas, Alan, Kenneth
 
 
