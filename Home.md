@@ -11,6 +11,7 @@ Welcome to the EESSI meetings wiki!
 
 ### 2025
 
+* [EESSI sync meeting on software testing: 12 June 2025](https://github.com/EESSI/meetings/wiki/Sync-meeting-on-EESSI-test-suite-(2025-06-12))
 * [EESSI sync meeting on EESSI version 2025.06: 6 June 2025](https://github.com/EESSI/meetings/wiki/Sync-meeting-on-EESSI-version-2025.06-(2025-06-06))
 * [online EESSI meeting: Thu 8 May 2025 - 14:00 CEST (12:00 UTC)](https://github.com/EESSI/meetings/wiki/meeting-2025-05-08)
 * [EESSI sync meeting on software testing: 28 April 2025](https://github.com/EESSI/meetings/wiki/Sync-meeting-on-EESSI-test-suite-(2025-04-28))
