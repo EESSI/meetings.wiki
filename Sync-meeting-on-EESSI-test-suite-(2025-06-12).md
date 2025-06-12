@@ -21,6 +21,9 @@ Attending: Satish, Caspar, Kenneth, Sam
         - TODO: add the comment in the code about the multiple invocations of `mpirun`
         - Will add a 1M mesh in the future that will run at smaller scales (will be tagged CI)
         - Sam: tested on Skylake nodes, worked fine.
+    - Create a follow-up PR for creating a standard function that sets a minimum core count in the EESSI mixin class.
+        - Use a standard phrase for the test skip.
+    
 
 Done:
     - Satish removed the list of tests, as it's already in the table of contents
