@@ -3,14 +3,16 @@ Welcome to the EESSI meetings wiki!
 ## Next meetings
 
 * *(as of September 2024, online EESSI meetings will take place every other month!)*
-* [online EESSI meeting: Thu 3 July 2025 - 14:00 CEST (12:00 UTC)](https://github.com/EESSI/meetings/wiki/meeting-2025-07-03)
 * [online EESSI meeting: Thu 4 Sept 2025 - 14:00 CEST (12:00 UTC)](https://github.com/EESSI/meetings/wiki/meeting-2025-09-04)
+* [online EESSI meeting: Thu 6 Nov 2025 - 14:00 CET (13:00 UTC)](https://github.com/EESSI/meetings/wiki/meeting-2025-11-06)
+* [online EESSI meeting: Thu 8 Jan 2026 - 14:00 CET (13:00 UTC)](https://github.com/EESSI/meetings/wiki/meeting-2026-01-08)
 
 
 ## Previous meetings
 
 ### 2025
 
+* [online EESSI meeting: Thu 3 July 2025 - 14:00 CEST (12:00 UTC)](https://github.com/EESSI/meetings/wiki/meeting-2025-07-03)
 * [EESSI sync meeting on EESSI version 2025.06: 13 June 2025](https://github.com/EESSI/meetings/wiki/Sync-meeting-on-EESSI-version-2025.06-(2025-06-13))
 * [EESSI sync meeting on software testing: 12 June 2025](https://github.com/EESSI/meetings/wiki/Sync-meeting-on-EESSI-test-suite-(2025-06-12))
 * [EESSI sync meeting on EESSI version 2025.06: 6 June 2025](https://github.com/EESSI/meetings/wiki/Sync-meeting-on-EESSI-version-2025.06-(2025-06-06))
