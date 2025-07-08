@@ -22,12 +22,12 @@ Attending: Caspar, Kenneth, Sam, Satish
     - Satish: there's an uncaught if-elif still in the API docs PR. https://github.com/EESSI/docs/blob/67457e1d08ccca72979cf7c03202f8c7f73a2991/docs/generate_eessi_testsuite_api_docs.py#L37
         - Satish will make a fix for this
 
-Done:
+- Done:
     - Docs PR for API documentation is merged! Live on e.g. https://www.eessi.io/docs/testsuite_api/eessi/testsuite/eessi_mixin/ 
     - OpenFOAM lid driven cavity was merged [#243](https://github.com/EESSI/test-suite/pull/243)
     - OpenFOAM added to list of available tests https://www.eessi.io/docs/test-suite/available-tests/
     
-TODO
+- TODO
     - Create a follow-up PR for creating a standard function that sets a minimum core count in the EESSI mixin class.
         - Use a standard phrase for the test skip.
         - Tests currently using this kind of functionality are: CP2K, OSU and OpenFOAM.
