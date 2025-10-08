@@ -12,6 +12,7 @@ Welcome to the EESSI meetings wiki!
 
 ### 2025
 
+* [EESSI sync meeting on software testing: 10 Oct 2025](https://github.com/EESSI/meetings/wiki/Sync-meeting-on-EESSI-test-suite-(2025-10-08))
 * [EESSI sync meeting on software testing: 24 Sep 2025](https://github.com/EESSI/meetings/wiki/Sync-meeting-on-EESSI-test-suite-(2025-09-24))
 * [EESSI CVMFS meeting: Thu 4 Sept 2025](https://github.com/EESSI/meetings/wiki/EESSI-CVMFS-meeting-2025-09-04)
 * [online EESSI meeting: Thu 4 Sept 2025 - 14:00 CEST (12:00 UTC)](https://github.com/EESSI/meetings/wiki/meeting-2025-09-04)
