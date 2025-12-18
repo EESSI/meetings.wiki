@@ -8,7 +8,7 @@
 
 ## Meeting (2025-12-18)
 
-Attending: Lara, Caspar, Sam
+Attending: Lara, Caspar, Sam, Satish
 
 - Replace `bench_name_ci` with `is_ci_test` https://github.com/EESSI/test-suite/pull/301/changes
     - Can be tested, pretty uncontroversial
