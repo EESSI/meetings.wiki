@@ -12,7 +12,7 @@ Welcome to the EESSI meetings wiki!
 ### 2026
 
 * [online EESSI meeting: Thu ~8~ 15 Jan 2026 - 14:00 CET (13:00 UTC)](https://github.com/EESSI/meetings/wiki/meeting-2026-01-15)
-* [EESSI sync meeting on ROCm support: Wed 14 Jan 2026 13:15 - 14:15 CET](https://github.com/EESSI/meetings/wiki/meeting-2026-01-14)
+* [EESSI sync meeting on ROCm support: Wed 14 Jan 2026 13:15 - 14:15 CET](https://github.com/EESSI/meetings/wiki/Sync-meeting-on-EESSI-ROCm-support-(2026-01-14))
 
 ### 2025
 
