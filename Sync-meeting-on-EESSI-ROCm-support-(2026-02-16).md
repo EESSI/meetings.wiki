@@ -1,0 +1,49 @@
+attendees:
+- Caspar & Aayush (SURF)
+- Jan (JSC)
+- Bob (RUG)
+- Kenneth (HPC-UGent)
+
+notes:
+- amdsmi easyconfig PR merged
+	- TODO: also install in EESSI
+		- where? in CPU prefix (doesn't need to be built for specific AMD GPU targets)
+		- for now keep building on top of EESSI with EESSI-extend
+		- or through project in dev.eessi.io?
+		- we can actually already deploy in software.eessi.io, but not expose it yet (don't update init scripts for now)
+			- would allow testing on LUMI soon...
+			- could add Lmod load hook to require setting an environment variable to use those modules
+- which AMD GPU targets to use?
+	- see table in ROCm docs
+	- initial set: gfx950 (CDNA4), gfx942 (CDNA3), gfx90a (CDNA2)
+	- using LLVM target name (like gfx90a) in installation path
+	- we shouldn't always enable XXX (not supported by all GPUs)
+- make draft PR to update init script to auto-detect AMD GPU
+	- can be based on `cat /sys/class/kfd/kfd/topology/nodes/*/properties | grep gfx_target_version`
+	- cfr. recent comments by Jan in Slack
+	- AMD also uses this, with a fallback relying on HIP
+		- we can also use amdsmi on the host as additional fallback
+- building ROCm-LLVM on top of EESSI
+	- worked for Aayush, failed for Caspar but probably because of an out-of-memory error
+	- Jan: there is a way to make build of ROCm-LLVM a bit more aware of available memory
+- already deploy things that only require ROCm compiler in EESSI?
+	- makes sense, as long as they won't be moved to a more "full" toolchain
+	- `hip*` packages are just a wrapper on top of `rocm-*` packages (?)
+- ROCm 7.2 in 2025b easyconfigs generation makes sense
+	- significant changes between ROCm 6.x and 7.x
+		- some significant gains can be obtained w.r.t. required build time
+		- allows testing some thigns, not all (but AMD isn't doing that either)
+- Jan opened issue to avoid relying on Git metadata
+	- https://github.com/ROCm/TheRock/issues/3245
+- TheRock
+	- https://fosdem.org/2026/schedule/event/VHJYP8-rocm-on-the-rocks/
+	- will likely be the only thing that will be supported going forward
+- TODO
+	- port more easyconfigs to newer toolchain
+	- bring amdsmi to EESSI
+	- framework PR to add (full) ROCm toolchain
+		- there may be trouble with math libraries
+		- can consider using `--include-toolchains` in EESSI while those are not included in EasyBuild release
+			- those toolchain definitions can be parked in EESSI next to EasyBuild hooks
+- next meeting
+	- Mon 16 Mar'26 10:00-11:00 CET
