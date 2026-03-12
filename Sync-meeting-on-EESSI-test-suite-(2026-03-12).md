@@ -1,6 +1,6 @@
 ## Meeting (2025-03-12)
 
-Attending: Lara, Caspar, Sam, Satish
+Attending: Lara, Caspar, Sam
 
 **How to deal with multiple EESSI versions?**
 
