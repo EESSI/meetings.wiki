@@ -39,6 +39,7 @@ https://github.com/EESSI/test-suite/pull/322)
     - Gromacs & Metallwals & QuantumEspresso & OSU: pull out from ReFrame hpctestlib into our own test suite.
 
 **Discussed**
+
 Should we submit something to EuroHPC User Day https://easychair.org/cfp/EuroHPCUserDays2026 ?
 - Seems to be a bit of a mismatch with the audience: test suite is not super relevant to end-users
 - Also mismatch with the format: a 10-page paper is not something we can easily write on the test suite. The work in the deliverable for WP5 could have been suitable - but that's already published there, so that can no longer be used.
