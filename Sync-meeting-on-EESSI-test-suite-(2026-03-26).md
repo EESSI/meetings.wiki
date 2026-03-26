@@ -4,9 +4,11 @@ Attending: Lara, Satish, Sam, Caspar
 
 
 **Merged**
+
 None
 
 **Open**
+
 - Support multiple EESSI versions through ReFrame environments - without requiring the ability to combine `system:part` notation with features (see https://github.com/reframe-hpc/reframe/pull/3613) [#326](https://github.com/EESSI/test-suite/pull/326)
     - Caspar: will fix unit tests issues
     - Sam: will review after unit tests are fixed, see if he can implement the caching.
@@ -25,6 +27,7 @@ None
     - Long term plan (follow-up PR): integrate this into our own test classes, since we don't need the separation between library class and test implementation for the EESSI test suite. 
     
 **Action items**
+
 - Lara:
     - Review: https://github.com/EESSI/test-suite/pull/314 (TODO)
         - Caspar will check if this works, or if he forgot to push the latest changes. If it works, I'll paste a listing of the tests
