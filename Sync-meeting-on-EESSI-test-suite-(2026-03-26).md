@@ -2,10 +2,6 @@
 
 Attending: Lara, Satish, Sam, Caspar
 
-**How to deal with multiple EESSI versions?**
-
-- https://github.com/reframe-hpc/reframe/pull/3613 pinged Vasileos, it's on his radar, but trouble finding time.
-- Implementation that works with current ReFrame version, see [#326](https://github.com/EESSI/test-suite/pull/326)
 
 **Merged**
 None
@@ -36,4 +32,8 @@ None
     - Work on wrapping ReFrames `find_modules` function to cache the result.
 
 **Discussed**
-Nothing to discuss
+
+How to deal with multiple EESSI versions?
+
+- https://github.com/reframe-hpc/reframe/pull/3613 pinged Vasileos, it's on his radar, but trouble finding time.
+- Implementation that works with current ReFrame version, see [#326](https://github.com/EESSI/test-suite/pull/326)
