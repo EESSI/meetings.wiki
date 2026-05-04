@@ -12,3 +12,6 @@ Attending: Aayush, Jan Andre, Kenneth, Caspar
 
 - rfoss [easyconfigs pr](https://github.com/easybuilders/easybuild-easyconfigs/pull/25848) looks ok, but
   - lapack tests are still disabled for OpenBLAS. Currently, the `OpenBLAS-0.3.30_better-support-llvm-flang.patch` patch doesn't apply to this OpenBlas version (0.3.29). Jan thinks if it does, maybe the number of test failures would be lower and we could re-enable running the tests. He'll look into it.
+
+- [TheRock PR](https://github.com/easybuilders/easybuild-easyconfigs/pull/25467) will build all rocm components in a single prefix.
+  - This probably means fewer issues with build systems checking e.g. `ROCM_PATH` and expecting it to find all components in that same prefix.
