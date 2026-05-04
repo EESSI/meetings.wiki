@@ -11,6 +11,7 @@ Welcome to the EESSI meetings wiki!
 
 ### 2026
 
+* [EESSI sync meeting on ROCm support: Wed 4 May 2026 16:00 - 17:00 CET](https://github.com/EESSI/meetings/wiki/Sync-meeting-on-EESSI-ROCm-support-(2026-05-04))
 * [EESSI sync meeting on software testing: 29 Apr 2026](https://github.com/EESSI/meetings/wiki/Sync-meeting-on-EESSI-test-suite-(2026-04-29))
 * [EESSI sync meeting on ROCm support: Wed 13 Apr 2026 11:00 - 12:00 CET](https://github.com/EESSI/meetings/wiki/Sync-meeting-on-EESSI-ROCm-support-(2026-04-13))
 * [EESSI sync meeting on software testing: 09 Apr 2026](https://github.com/EESSI/meetings/wiki/Sync-meeting-on-EESSI-test-suite-(2026-04-09))
