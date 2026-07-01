@@ -22,5 +22,5 @@ Attending: Lara, Sam, Caspar
 
 **Action items**
 
-- Caspar: Update user docs to reflect [#326](https://github.com/EESSI/test-suite/pull/326) ?
+- Caspar: Update user docs to reflect [#326](https://github.com/EESSI/test-suite/pull/326)
 - Caspar: after #313 is merged, make a new release.
