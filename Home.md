@@ -4,7 +4,6 @@ Welcome to the EESSI meetings wiki!
 
 ## Next meetings
 
-* [online EESSI meeting: Thu 2 July 2026 - 14:00 CEST (12:00 UTC)](https://github.com/EESSI/meetings/wiki/meeting-2026-07-02)
 * [online EESSI meeting: Thu 3 Sept 2026 - 14:00 CEST (12:00 UTC)](https://github.com/EESSI/meetings/wiki/meeting-2026-09-03)
 * [online EESSI meeting: Thu 5 Nov 2026 - 14:00 CET (13:00 UTC)](https://github.com/EESSI/meetings/wiki/meeting-2026-11-05)
 
@@ -15,6 +14,7 @@ Welcome to the EESSI meetings wiki!
 
 * [EESSI sync meeting on software testing: 30 July 2026](https://github.com/EESSI/meetings/wiki/Sync-meeting-on-EESSI-test-suite-(2026-07-30))
 * [EESSI sync meeting on ROCm support: Tue 13 July 2026 10:00 - 11:00 CET](https://github.com/EESSI/meetings/wiki/Sync-meeting-on-EESSI-ROCm-support-(2026-07-13))
+* [online EESSI meeting: Thu 2 July 2026 - 14:00 CEST (12:00 UTC)](https://github.com/EESSI/meetings/wiki/meeting-2026-07-02)
 * [EESSI sync meeting on software testing: 1 July 2026](https://github.com/EESSI/meetings/wiki/Sync-meeting-on-EESSI-test-suite-(2026-07-01))
 * [EESSI sync meeting on software testing: 17 June 2026](https://github.com/EESSI/meetings/wiki/Sync-meeting-on-EESSI-test-suite-(2026-06-17))
 * [EESSI sync meeting on ROCm support: Tue 16 June 2026 10:00 - 11:00 CET](https://github.com/EESSI/meetings/wiki/Sync-meeting-on-EESSI-ROCm-support-(2026-06-16))
