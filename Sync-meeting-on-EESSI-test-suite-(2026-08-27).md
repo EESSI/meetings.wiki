@@ -1,4 +1,8 @@
+- every 2 weeks on Thursday at 14:00 CE(S)T
+- next meetings:
+    - Thu 10 September 2026 @ 14:00 - Sam, Lara, Satish
 
+## Meeting (2026-08-27)
 **Merged**
 - [#832](https://github.com/EESSI/docs/pull/832)
 
