@@ -1,3 +1,9 @@
+## Planning
+
+- every 2 weeks on Thursday at 14:00 CE(S)T
+- next meetings:
+    - Thu 15 October 2026 @ 15:00 - Sam, Lara, Satish, Caspar
+
 ## Meeting (2026-10-15)
 **Merged**
 - [#357](https://github.com/EESSI/test-suite/pull/357)
