@@ -12,5 +12,5 @@
 **Open issues**
 - [#373](https://github.com/EESSI/test-suite/issues/373) review docs section "Enabling GPU tests when submitting from a CPU-only node" (new)
 - [#371](https://github.com/EESSI/test-suite/issues/371) run_reframe.sh doesn't install easybuild (new)
-- [#369](https://github.com/EESSI/test-suite/issues/369) Getting a GCC key error
-- [#368](https://github.com/EESSI/test-suite/issues/368) Wrong thread-binding for Numpy test on RISC-V system
+- [#369](https://github.com/EESSI/test-suite/issues/369) Getting a GCC key error => Workaround in place, so closed
+- [#368](https://github.com/EESSI/test-suite/issues/368) Wrong thread-binding for Numpy test on RISC-V system => still need to test stand-alone OpenMP-enabled C-code
