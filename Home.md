@@ -13,6 +13,7 @@ Welcome to the EESSI meetings wiki!
 
 ### 2026
 
+* [EESSI sync meeting on software testing: 17 Dec 2026](https://github.com/EESSI/meetings/wiki/Sync-meeting-on-EESSI-test-suite-(2026-12-17))
 * [EESSI sync meeting on software testing: 3 Dec 2026](https://github.com/EESSI/meetings/wiki/Sync-meeting-on-EESSI-test-suite-(2026-12-03))
 * [EESSI sync meeting on software testing: 18 Nov 2026](https://github.com/EESSI/meetings/wiki/Sync-meeting-on-EESSI-test-suite-(2026-11-18))
 * [EESSI sync meeting on software testing: 5 Nov 2026](https://github.com/EESSI/meetings/wiki/Sync-meeting-on-EESSI-test-suite-(2026-11-05))
